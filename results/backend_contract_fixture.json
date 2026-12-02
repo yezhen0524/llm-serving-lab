@@ -1,0 +1,28 @@
+{
+  "model": "fixture-model",
+  "revision_label": "synthetic-fixture-v1",
+  "scope": "synthetic HTTP fixture; no model computation",
+  "fixture": true,
+  "max_tokens": 16,
+  "passed": true,
+  "routes": {
+    "direct": {
+      "advertised": true,
+      "nonstream_ok": true,
+      "stream_ok": true,
+      "nonstream_completion_tokens": 2,
+      "stream_completion_tokens": 2,
+      "errors": [],
+      "passed": true
+    },
+    "gateway": {
+      "advertised": true,
+      "nonstream_ok": true,
+      "stream_ok": true,
+      "nonstream_completion_tokens": 2,
+      "stream_completion_tokens": 2,
+      "errors": [],
+      "passed": true
+    }
+  }
+}

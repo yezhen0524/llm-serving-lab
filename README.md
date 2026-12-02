@@ -1,6 +1,6 @@
 # LLM Serving Lab
 
-A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.8.0 engineering baseline; not a production-ready platform.
+A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.9.0 engineering baseline; not a production-ready platform.
 
 ## Architecture
 
@@ -104,3 +104,7 @@ Study [Learning roadmap](docs/learning/README.md) and [six-lesson workbook](docs
 ## v0.8.0: repeated open-loop deadline experiment
 
 `python -m benchmarks.repeated_open_loop` runs isolated 25/150 ms queue deadlines, rates 8/24/40 requests/s, three repeats of 16 requests per cell (288 formal requests). All admitted/rejected/finalized counters reconcile and each trial drains. At 24/s, HTTP successes are 33/39 but SLO successes 33/16 per 48 requests (short/long deadline). At 40/s SLO successes 24/12. First-content SLO 100 ms and end-to-end SLO 300 ms; goodput includes drain. See `results/repeated_open_loop_cpu.json` and lossless raw archive, plus [independent practice](docs/learning/practice_v080.md). Synthetic loopback HTTP, finite workload, not real LLM throughput. Transformer dependencies/model weights unavailable in the Linux container; DNS resolution to Hugging Face failed. Docker CLI absent; real-model and deployment validation remain pending.
+
+## v0.9.0: backend contract
+
+`python -m benchmarks.contract_fixture` verifies direct and gateway model listing, nonstream and SSE usage/termination against a real loopback synthetic fixture. The opt-in `benchmarks.backend_contract` checks a user-configured local backend; passing does not prove model identity. 28 CPU/JDK tests passed. See [acceptance protocol](docs/backend_acceptance.md) and [Lab 8](docs/learning/practice_v090.md). Actual pretrained backend, Docker and GPU still pending.

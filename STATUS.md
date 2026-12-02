@@ -43,3 +43,8 @@
 - Transformers absent; no pretrained model verified, Hugging Face DNS lookup failed. Docker not present. No paid resources or user hardware changes.
 
 Local full regression: 25/25 passed. Remote CI must be checked for the exact latest commit.
+
+## v0.9.0 — Linux CPU / JDK21
+
+- 28/28 pytest. Actual direct/gateway loopback fixture contract passed both routes; negative tests reject missing usage/model and invalid counts/URLs. Fixture token counts are fabricated; no pretrained model run.
+- Added real-backend acceptance protocol and Lab 8. No Transformers/Docker, HF DNS unavailable; real-model/GPU/deployment gates pending.
