@@ -1,0 +1,5 @@
+# Streaming deadlines and recovery
+
+The HTTP request timeout and admission wait timeout do not guarantee bounded response-body reads after headers. The Java proxy submits each upstream read to a virtual thread and waits at most the configured idle interval. On timeout it cancels the future and closes the upstream stream via try-with-resources; the finally block releases both semaphores. This adds per-read task overhead. Once HTTP headers are sent, status cannot change to 502; partial SSE must be treated as failed when DONE is missing. Do not retry after emitting partial content.
+
+Tests use an actual local HTTP/1.1 upstream: hold the response after the first event, verify early delivery and 429 under full admission; stall after a fragment and verify failure/recovery; close the downstream client and verify recovery by the upstream idle deadline. This does not guarantee immediate disconnect detection, bound downstream write or inbound body read, or enforce total duration; production needs further controls. The one-repeat Java-to-Uvicorn probe is a smoke test, not a statistically meaningful speed comparison. Docker is not built in the current environment.

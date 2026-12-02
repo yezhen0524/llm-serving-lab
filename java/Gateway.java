@@ -11,12 +11,13 @@ public class Gateway {
     private final HttpClient client = HttpClient.newBuilder().version(HttpClient.Version.HTTP_1_1).connectTimeout(Duration.ofSeconds(5)).build();
     private final URI upstream;
     private final Semaphore outstanding, active;
-    private final long waitMs;
+    private final long waitMs, idleMs;
+    private final ExecutorService readers = Executors.newVirtualThreadPerTaskExecutor();
 
-    Gateway(URI upstream, int running, int pending, long waitMs) {
-        if (running < 1 || pending < 0 || waitMs < 1) throw new IllegalArgumentException("invalid limits");
+    Gateway(URI upstream, int running, int pending, long waitMs, long idleMs) {
+        if (running < 1 || pending < 0 || waitMs < 1 || idleMs < 1) throw new IllegalArgumentException("invalid limits");
         if (!"http".equals(upstream.getScheme()) || !"127.0.0.1".equals(upstream.getHost()) || upstream.getUserInfo() != null || upstream.getPort() < 1 || !"/v1/chat/completions".equals(upstream.getPath()) || upstream.getQuery() != null || upstream.getFragment() != null) throw new IllegalArgumentException("loopback HTTP chat endpoint required");
-        this.upstream = upstream; this.waitMs = waitMs;
+        this.upstream = upstream; this.waitMs = waitMs; this.idleMs = idleMs;
         outstanding = new Semaphore(Math.addExact(running, pending)); active = new Semaphore(running, true);
     }
 
@@ -25,6 +26,22 @@ public class Gateway {
         e.getResponseHeaders().set("Content-Type", "text/plain; charset=utf-8");
         e.sendResponseHeaders(status, bytes.length);
         e.getResponseBody().write(bytes);
+    }
+
+    /** Bound each upstream read after headers; never retry a partial stream. */
+    private int readWithDeadline(InputStream in, byte[] buf) throws IOException, InterruptedException {
+        Future<Integer> read = readers.submit(() -> in.read(buf));
+        try {
+            return read.get(idleMs, TimeUnit.MILLISECONDS);
+        } catch (TimeoutException ex) {
+            read.cancel(true);
+            throw new IOException("upstream read deadline exceeded", ex);
+        } catch (ExecutionException ex) {
+            throw new IOException("upstream read failed", ex.getCause());
+        } catch (InterruptedException ex) {
+            read.cancel(true);
+            throw ex;
+        }
     }
 
     void handle(HttpExchange e) throws IOException {
@@ -44,7 +61,7 @@ public class Gateway {
                 res.headers().firstValue("Retry-After").ifPresent(v -> e.getResponseHeaders().set("Retry-After", v));
                 e.sendResponseHeaders(res.statusCode(), 0); headersSent = true;
                 byte[] buf = new byte[8192]; int n;
-                while ((n = input.read(buf)) != -1) { e.getResponseBody().write(buf,0,n); e.getResponseBody().flush(); }
+                while ((n = readWithDeadline(input, buf)) != -1) { e.getResponseBody().write(buf,0,n); e.getResponseBody().flush(); }
             }
         } catch (InterruptedException ex) {
             Thread.currentThread().interrupt(); if (!headersSent) reply(e,503,"interrupted");
@@ -56,8 +73,8 @@ public class Gateway {
     }
 
     public static void main(String[] args) throws IOException {
-        if (args.length != 5) throw new IllegalArgumentException("port upstream-url max-active max-pending queue-ms");
-        Gateway g = new Gateway(URI.create(args[1]), Integer.parseInt(args[2]), Integer.parseInt(args[3]), Long.parseLong(args[4]));
+        if (args.length != 5 && args.length != 6) throw new IllegalArgumentException("port upstream-url max-active max-pending queue-ms [read-idle-ms]");
+        Gateway g = new Gateway(URI.create(args[1]), Integer.parseInt(args[2]), Integer.parseInt(args[3]), Long.parseLong(args[4]), args.length == 6 ? Long.parseLong(args[5]) : 30000);
         HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1",Integer.parseInt(args[0])), 64);
         server.setExecutor(Executors.newVirtualThreadPerTaskExecutor());
         server.createContext("/healthz", e -> { try { reply(e,200,"ok"); } finally { e.close(); } });

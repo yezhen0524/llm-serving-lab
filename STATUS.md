@@ -25,3 +25,8 @@
 
 - 17/17 pytest cases (including 2 Java loopback contract tests). Direct versus Java hop: 36/36 successes per path; median 12-request elapsed 0.140166336 s direct, 0.161147472 s via Java. Three measured repeats plus two warmups per path, concurrency two, synthetic backend only.
 - First Java-to-Uvicorn run returned 422 with default HTTP negotiation; explicit HTTP/1.1 resolved it. Docker template unbuilt; no Maven/Spring Boot or production readiness claim.
+
+## v0.6.0 — Linux CPU / JDK 21
+
+- 20/20 tests (three new real Java HTTP tests). Upstream first event arrives before completion; full admission rejects with 429; stalled body read and downstream disconnect recover the sole slot by idle deadline. Java-to-Uvicorn one-repeat smoke: 12/12 successes on each path.
+- Read timeout is not total response deadline; no guarantee of immediate disconnect detection during read, downstream writes or body reads. No retry of partial response; client must check SSE DONE. No Docker CLI, real model, GPU or public deployment.

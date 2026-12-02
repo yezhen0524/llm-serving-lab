@@ -1,6 +1,6 @@
 # LLM Serving Lab
 
-A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.5.0 engineering baseline; not a production-ready platform.
+A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.6.0 engineering baseline; not a production-ready platform.
 
 ## Architecture
 
@@ -90,3 +90,7 @@ The committed `results/overload_cpu.json` is a readable summary; `results/overlo
 ## v0.5.0: independent Java gateway baseline
 
 JDK 21 (no Maven dependencies): `javac -d artifacts/java java/Gateway.java`, then `java -cp artifacts/java Gateway 8001 http://127.0.0.1:8000/v1/chat/completions 2 2 2000` with the Python gateway running. The proxy uses explicit HTTP/1.1, bounded admission, streamed bytes, and fixed loopback upstream. `python -m benchmarks.java_probe` compares direct versus extra Java hop against the same mock; see `results/java_cpu.json` and lossless `results/java_cpu.json.gz`. Local 17 tests passed, including two real Java HTTP contract tests. Dockerfile not built; no Spring Boot, real model or GPU verification. See `docs/learning/java_gateway.md` and `HANDOFF.md`.
+
+## v0.6.0: Java stream read deadline
+
+Optional sixth Java CLI argument `read-idle-ms` (default 30000) bounds each upstream body read after headers. Timeout cancels the read and closes the stream; the client may see HTTP 200 with incomplete SSE, so check DONE. No retry after partial content. Actual loopback tests verify early streaming, 429, stalled-read recovery and downstream disconnect recovery by deadline. 20 tests passed; Java-to-Uvicorn smoke 12/12 per path. Raw data in `results/java_v06_smoke.json.gz`. This is not a total stream, downstream write or request body deadline. Immediate disconnect detection while blocked is not guaranteed. Docker remains unbuilt; no real model/GPU or production verification.

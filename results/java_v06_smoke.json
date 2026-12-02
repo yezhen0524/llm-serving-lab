@@ -1,0 +1,17 @@
+{
+  "scope": "closed-loop synthetic HTTP; extra Java hop versus direct Python, not language or LLM throughput comparison",
+  "summary": [
+    {
+      "route": "direct",
+      "median_elapsed_seconds": 0.13659138000002713,
+      "successful": 12
+    },
+    {
+      "route": "java",
+      "median_elapsed_seconds": 0.16131498200047645,
+      "successful": 12
+    }
+  ],
+  "repeats": 1,
+  "raw_archive": "java_v06_smoke.json.gz"
+}
