@@ -1,6 +1,6 @@
 # LLM Serving Lab
 
-A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.4.0 engineering baseline; not a production-ready platform.
+A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.5.0 engineering baseline; not a production-ready platform.
 
 ## Architecture
 
@@ -86,3 +86,7 @@ The committed `results/overload_cpu.json` is a readable summary; `results/overlo
 ## v0.4.0: usage-aware SLO probe
 
 `python -m benchmarks.slo --model mock --requests 3 --concurrency 2` against the running gateway verifies the probe. For a compatible real model endpoint, set `SERVING_UPSTREAMS` and use its model name instead. The probe requests `stream_options.include_usage`, parses complete SSE events, and counts all submitted requests in SLO attainment. Token throughput is null unless every successful stream reports completion-token usage. Client first-content latency is not necessarily token-level TTFT. This release adds the integration/measurement path, not a verified pretrained model deployment. See [handoff](HANDOFF.md).
+
+## v0.5.0: independent Java gateway baseline
+
+JDK 21 (no Maven dependencies): `javac -d artifacts/java java/Gateway.java`, then `java -cp artifacts/java Gateway 8001 http://127.0.0.1:8000/v1/chat/completions 2 2 2000` with the Python gateway running. The proxy uses explicit HTTP/1.1, bounded admission, streamed bytes, and fixed loopback upstream. `python -m benchmarks.java_probe` compares direct versus extra Java hop against the same mock; see `results/java_cpu.json` and lossless `results/java_cpu.json.gz`. Local 17 tests passed, including two real Java HTTP contract tests. Dockerfile not built; no Spring Boot, real model or GPU verification. See `docs/learning/java_gateway.md` and `HANDOFF.md`.

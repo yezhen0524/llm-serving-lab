@@ -20,3 +20,8 @@
 
 - 15/15 pytest tests passed; mock loopback HTTP smoke 3/3 success and 3/3 within configured SLO, no token usage reported. MockTransport verifies usage forwarding, multi-line SSE, missing usage and truncation.
 - Real pretrained endpoint and GPU measurements not yet verified. No changes to user hardware or paid resources.
+
+## v0.5.0 — Linux CPU / JDK 21
+
+- 17/17 pytest cases (including 2 Java loopback contract tests). Direct versus Java hop: 36/36 successes per path; median 12-request elapsed 0.140166336 s direct, 0.161147472 s via Java. Three measured repeats plus two warmups per path, concurrency two, synthetic backend only.
+- First Java-to-Uvicorn run returned 422 with default HTTP negotiation; explicit HTTP/1.1 resolved it. Docker template unbuilt; no Maven/Spring Boot or production readiness claim.

@@ -1,0 +1,60 @@
+{
+  "scope": "closed-loop synthetic HTTP; extra Java hop versus direct Python, not language or LLM throughput comparison",
+  "summary": [
+    {
+      "route": "direct",
+      "median_elapsed_seconds": 0.14016633600022033,
+      "successful": 36
+    },
+    {
+      "route": "java",
+      "median_elapsed_seconds": 0.16114747199935664,
+      "successful": 36
+    }
+  ],
+  "rows": [
+    {
+      "route": "direct",
+      "repeat": 0,
+      "elapsed_seconds": 0.14016633600022033,
+      "successful": 12,
+      "slo_met": 12
+    },
+    {
+      "route": "java",
+      "repeat": 0,
+      "elapsed_seconds": 0.16114747199935664,
+      "successful": 12,
+      "slo_met": 12
+    },
+    {
+      "route": "java",
+      "repeat": 1,
+      "elapsed_seconds": 0.1455505460007771,
+      "successful": 12,
+      "slo_met": 12
+    },
+    {
+      "route": "direct",
+      "repeat": 1,
+      "elapsed_seconds": 0.1364650450004774,
+      "successful": 12,
+      "slo_met": 12
+    },
+    {
+      "route": "direct",
+      "repeat": 2,
+      "elapsed_seconds": 0.14110060300026817,
+      "successful": 12,
+      "slo_met": 12
+    },
+    {
+      "route": "java",
+      "repeat": 2,
+      "elapsed_seconds": 0.16613241600043693,
+      "successful": 12,
+      "slo_met": 12
+    }
+  ],
+  "raw_archive": "java_cpu.json.gz"
+}
