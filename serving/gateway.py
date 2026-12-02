@@ -124,7 +124,7 @@ def create_app(config=None, transport=None):
             app.state.upstream_client = client
             yield
 
-    app = FastAPI(title='LLM Serving Lab', version='0.7.0', lifespan=lifespan)
+    app = FastAPI(title='LLM Serving Lab', version='0.8.0', lifespan=lifespan)
     app.state.gate = gate
     app.state.counts = counts
 

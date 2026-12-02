@@ -77,3 +77,7 @@ Explain the design in two minutes: request enters validated API, bounded admissi
 **Self-check (answer aloud).** (1) Why is an async HTTP client useful? (2) Difference between queue wait and upstream idle timeout? (3) Why are mock text fragments not tokens? (4) Why might p99 fall during overload? (5) How would you test a real model? Answers: (1) reuse connections and allow concurrent IO; (2) before admission versus stalled response read; (3) only a matching tokenizer or server usage defines token counts; (4) rejection changes sample composition; (5) pin model and workload, exercise real endpoint, verify output/usage, report raw results and hardware metadata.
 
 **Exit checklist.** Reproduce the CPU test suite, explain every failure status with an example, trace one SSE request in source, independently write one test on a new branch, interpret the actual open-loop data and state three limits. Only then add the project to a resume using verified achievements rather than untested production claims.
+
+## Next practical lab (V0.8)
+
+Continue with [the independent coding lab](practice_v080.md): work through the example, write your solution before reading the reference, run its tests, then try the extension.

@@ -35,3 +35,11 @@
 
 - 22/22 local pytest tests passed; fixed-rate open-loop HTTP experiment with 24 requests per offered rate 8/16/40, success 24/24/11, SLO fraction 100%/100%/45.83%, goodput 8.00/15.34/15.03 requests/s. 13 queue timeouts at 40; drained active/pending=0. Synthetic backend only, no token throughput. Raw gzip and summary in results/.
 - Six-lesson learning workbook and roadmap added. No Docker CLI, Transformers/pretrained endpoint or GPU; deployment remains unverified. No laptop or paid compute used.
+
+## v0.8.0 — Linux CPU / JDK21
+
+- Added repeated fixed-rate benchmark, metric reconciliation, aggregate goodput/range and three tests. Formal 288 local HTTP requests; every trial drained and metrics reconciled. SLO fraction for 25 ms deadline at 8/24/40/s: 100%/68.75%/50%; for 150 ms: 100%/33.33%/25%. Success and goodput are distinct. Three short repeats per cell; not a production capacity estimate.
+- Learning lab 7: hand calculation, raw-data recomputation, policy selection, independent extension. Reference Python blocks executed.
+- Transformers absent; no pretrained model verified, Hugging Face DNS lookup failed. Docker not present. No paid resources or user hardware changes.
+
+Local full regression: 25/25 passed. Remote CI must be checked for the exact latest commit.

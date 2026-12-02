@@ -1,0 +1,118 @@
+{
+  "scope": "finite synthetic HTTP arrivals, not steady-state capacity or LLM throughput",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "settings": {
+    "max_active": 2,
+    "max_pending": 2,
+    "mock_delay": 0.02,
+    "first_slo": 0.1,
+    "e2e_slo": 0.3,
+    "requests": 16,
+    "repeats": 3,
+    "warmup_requests_per_rate": 4
+  },
+  "summary": [
+    {
+      "queue_timeout": 0.025,
+      "offered_rate": 8,
+      "repeats": 3,
+      "submitted": 48,
+      "successful": 48,
+      "slo_met": 48,
+      "slo_fraction": 1.0,
+      "status_counts": {
+        "200": 48
+      },
+      "goodput_median": 7.990566417190884,
+      "goodput_min": 7.985233992766565,
+      "goodput_max": 7.994472621632634,
+      "max_launch_lag_seconds": 0.009247853999113431
+    },
+    {
+      "queue_timeout": 0.025,
+      "offered_rate": 24,
+      "repeats": 3,
+      "submitted": 48,
+      "successful": 33,
+      "slo_met": 33,
+      "slo_fraction": 0.6875,
+      "status_counts": {
+        "200": 33,
+        "503": 15
+      },
+      "goodput_median": 14.673622237535566,
+      "goodput_min": 14.597288188789564,
+      "goodput_max": 14.687144050815526,
+      "max_launch_lag_seconds": 0.002886791332760652
+    },
+    {
+      "queue_timeout": 0.025,
+      "offered_rate": 40,
+      "repeats": 3,
+      "submitted": 48,
+      "successful": 24,
+      "slo_met": 24,
+      "slo_fraction": 0.5,
+      "status_counts": {
+        "200": 24,
+        "503": 24
+      },
+      "goodput_median": 15.317516209494432,
+      "goodput_min": 15.263788555346572,
+      "goodput_max": 15.486098528121232,
+      "max_launch_lag_seconds": 0.00570348199980799
+    },
+    {
+      "queue_timeout": 0.15,
+      "offered_rate": 8,
+      "repeats": 3,
+      "submitted": 48,
+      "successful": 48,
+      "slo_met": 48,
+      "slo_fraction": 1.0,
+      "status_counts": {
+        "200": 48
+      },
+      "goodput_median": 7.998310197009045,
+      "goodput_min": 7.99036153052052,
+      "goodput_max": 8.00458631978089,
+      "max_launch_lag_seconds": 0.01930454699868278
+    },
+    {
+      "queue_timeout": 0.15,
+      "offered_rate": 24,
+      "repeats": 3,
+      "submitted": 48,
+      "successful": 39,
+      "slo_met": 16,
+      "slo_fraction": 0.3333333333333333,
+      "status_counts": {
+        "200": 39,
+        "429": 9
+      },
+      "goodput_median": 5.880746148375635,
+      "goodput_min": 5.8620723913941095,
+      "goodput_max": 7.037120222761935,
+      "max_launch_lag_seconds": 0.0020804199994017836
+    },
+    {
+      "queue_timeout": 0.15,
+      "offered_rate": 40,
+      "repeats": 3,
+      "submitted": 48,
+      "successful": 27,
+      "slo_met": 12,
+      "slo_fraction": 0.25,
+      "status_counts": {
+        "200": 27,
+        "429": 21
+      },
+      "goodput_median": 6.549677934970317,
+      "goodput_min": 6.532558531388616,
+      "goodput_max": 6.563864622325568,
+      "max_launch_lag_seconds": 0.001466711000102816
+    }
+  ],
+  "raw_archive": "repeated_open_loop_cpu.json.gz"
+}

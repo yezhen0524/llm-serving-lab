@@ -14,3 +14,7 @@ Goal: explain, implement, test and defend a model-serving gateway, not merely ru
 | 6 | Production boundaries and interview | `HANDOFF.md` | defend tradeoffs without overclaiming |
 
 Read [the workbook](workbook.md) for all six lessons with worked examples, exercises, reference answers and reproducible commands. The earlier companion notes preserve each version's original findings. Run commands from the repository root in an isolated compatible environment. No external service, GPU or model download is needed for lessons 1–5. Do not expose the demo server to a public network.
+
+## V0.8 independent coding lab
+
+Read [the new practice lab](practice_v080.md) after the core workbook. It includes a worked hand calculation, two independent coding tasks, runnable reference solutions and an open challenge.

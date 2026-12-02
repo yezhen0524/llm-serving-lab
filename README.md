@@ -1,6 +1,6 @@
 # LLM Serving Lab
 
-A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.7.0 engineering baseline; not a production-ready platform.
+A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.8.0 engineering baseline; not a production-ready platform.
 
 ## Architecture
 
@@ -100,3 +100,7 @@ Optional sixth Java CLI argument `read-idle-ms` (default 30000) bounds each upst
 Open-loop benchmark: start the gateway with `SERVING_UPSTREAMS='{}' SERVING_MAX_ACTIVE=2 SERVING_MAX_PENDING=2 SERVING_QUEUE_TIMEOUT=.04 SERVING_MOCK_DELAY=.02 python -m uvicorn serving.gateway:app --host 127.0.0.1 --port 8000` (Linux shell; set equivalent env vars in PowerShell). Then run `python -m benchmarks.open_loop --rate 8 16 40 --requests 24`. Scheduled arrivals are independent of completion; launch lag contributes to SLO. Recorded mock success counts 24/24/11; at 40/s, 13 admission timeouts. Goodput includes drain. See `results/open_loop_cpu.json` and the gzip archive. 22 local tests passed. No real LLM throughput or production capacity claim.
 
 Study [Learning roadmap](docs/learning/README.md) and [six-lesson workbook](docs/learning/workbook.md): concepts, worked examples, source tours, exercises, reference answers and reproducible commands.
+
+## v0.8.0: repeated open-loop deadline experiment
+
+`python -m benchmarks.repeated_open_loop` runs isolated 25/150 ms queue deadlines, rates 8/24/40 requests/s, three repeats of 16 requests per cell (288 formal requests). All admitted/rejected/finalized counters reconcile and each trial drains. At 24/s, HTTP successes are 33/39 but SLO successes 33/16 per 48 requests (short/long deadline). At 40/s SLO successes 24/12. First-content SLO 100 ms and end-to-end SLO 300 ms; goodput includes drain. See `results/repeated_open_loop_cpu.json` and lossless raw archive, plus [independent practice](docs/learning/practice_v080.md). Synthetic loopback HTTP, finite workload, not real LLM throughput. Transformer dependencies/model weights unavailable in the Linux container; DNS resolution to Hugging Face failed. Docker CLI absent; real-model and deployment validation remain pending.
