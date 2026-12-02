@@ -10,3 +10,8 @@
 - 10/10 tests; 48/48 mock HTTP requests; 12 sequential upstream requests over one TCP connection.
 - Added lifespan-scoped connection pooling, cancellation-safe admission and stream cleanup; no retries on partial streams.
 - Real-model upstream, GPU and production load testing remain pending.
+
+## v0.3.0 — Linux CPU
+
+- 12/12 tests. Real closed-loop synthetic HTTP sweep: 24 requests per case at concurrency 1/2/4/8; success counts 24/24/6/2 respectively. 429 indicates queue full; 503 indicates admission timeout. All cases drained; no production or GPU throughput claim.
+- Prometheus histogram exposition and rejection reason counters added. Real upstream, open-loop workloads, multi-worker quotas, XPU/CUDA and Java implementation remain pending.

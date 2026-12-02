@@ -14,6 +14,7 @@ import httpx
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import PlainTextResponse, StreamingResponse
 from pydantic import BaseModel, Field
+from serving.metrics import Histogram
 
 
 class Message(BaseModel):
@@ -107,6 +108,8 @@ def create_app(config=None, transport=None):
     config = config or Settings.from_env()
     gate = Admission(config)
     counts = Counter()
+    queue_hist = Histogram("serving_admission_wait_seconds")
+    duration_hist = Histogram("serving_request_duration_seconds")
     @asynccontextmanager
     async def lifespan(app):
         headers = {'Authorization': f'Bearer {config.upstream_key}'} if config.upstream_key else {}
@@ -116,7 +119,7 @@ def create_app(config=None, transport=None):
             app.state.upstream_client = client
             yield
 
-    app = FastAPI(title='LLM Serving Lab', version='0.2.0', lifespan=lifespan)
+    app = FastAPI(title='LLM Serving Lab', version='0.3.0', lifespan=lifespan)
     app.state.gate = gate
     app.state.counts = counts
 
@@ -133,8 +136,9 @@ def create_app(config=None, transport=None):
         rows = [f'serving_active {gate.active}', f'serving_pending {gate.pending}']
         for name in ['accepted', 'rejected', 'completed', 'failed', 'cancelled']:
             rows.append(f'serving_requests_{name}_total {counts[name]}')
-        rows.append(f'serving_request_duration_seconds_sum {counts["duration"]:.9f}')
-        rows.append(f'serving_request_duration_seconds_count {counts["duration_count"]}')
+        rows.extend(f'serving_admission_rejected_total{{reason="{reason}"}} {counts[reason]}' for reason in ('full', 'timeout'))
+        rows.extend(queue_hist.render())
+        rows.extend(duration_hist.render())
         return '\n'.join(rows) + '\n'
 
     @app.post('/v1/chat/completions')
@@ -144,10 +148,12 @@ def create_app(config=None, transport=None):
         started = time.perf_counter()
         try:
             await gate.acquire()
-        except HTTPException:
+        except HTTPException as exc:
             counts['rejected'] += 1
+            counts['full' if exc.status_code == 429 else 'timeout'] += 1
             raise
         counts['accepted'] += 1
+        queue_hist.observe(time.perf_counter() - started)
         response = None
         finished = False
 
@@ -157,8 +163,7 @@ def create_app(config=None, transport=None):
                 return
             finished = True
             counts[status] += 1
-            counts['duration'] += time.perf_counter() - started
-            counts['duration_count'] += 1
+            duration_hist.observe(time.perf_counter() - started)
             try:
                 if response is not None:
                     with anyio.CancelScope(shield=True):

@@ -1,0 +1,5 @@
+# Overload, latency and observability
+
+A bounded queue protects capacity, not every request. With 2 active slots and 2 waiting slots, a fifth outstanding request gets 429; a queued request exceeding its deadline gets 503. Histograms use cumulative buckets, include +Inf, and report sum/count. Admission wait counts admitted requests only; duration counts finalized accepted requests. Rejection reasons have fixed cardinality. A histogram quantile is approximate, not the raw empirical p99.
+
+Exercise: 24 clients submit closed-loop work at concurrency 1, 2, 4 and 8. Predict failure rates and then run `python -m benchmarks.overload`. Inspect all status codes, successful requests/s, and latency among successes separately. Compare the count of accepted requests to finalized outcomes after drain. Explain why rejected requests can artificially improve success-only latency or reduce offered work. Do not equate synthetic fragments with LLM tokens. For production: open-loop arrival rate, repeat trials, separate input/output lengths, SLO goodput and a real upstream.

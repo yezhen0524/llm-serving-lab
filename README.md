@@ -1,6 +1,6 @@
 # LLM Serving Lab
 
-A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.2.0 engineering baseline; not a production-ready platform.
+A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.3.0 engineering baseline; not a production-ready platform.
 
 ## Architecture
 
@@ -76,3 +76,9 @@ See [design notes](docs/design.md) for scope, risks, metric semantics and next m
 4. Add per-model admission, cost-aware routing, retries only where safe, circuit breaking, observability dashboards, Docker/K8s deployment and an explicit security model. Benchmark under overload and verify recovery.
 
 References: [vLLM installation](https://docs.vllm.ai/en/stable/getting_started/installation/gpu/), [FastAPI streaming responses](https://fastapi.tiangolo.com/advanced/custom-response/).
+
+## v0.3.0: overload and observability
+
+`python -m benchmarks.overload --out artifacts/overload.json` runs a real local HTTP sweep against the synthetic backend with two active and two waiting slots. The gateway now exports cumulative admission-wait and finalized-request-duration histograms plus bounded rejection-reason counters. CPU tests: 12. See `results/overload_cpu.json` and `docs/learning/overload.md`. A successful-request percentile excludes failures and is not an end-to-end availability measure.
+
+The committed `results/overload_cpu.json` is a readable summary; `results/overload_cpu.json.gz` preserves every original row/trace losslessly. Reproduction commands write uncompressed full JSON.
