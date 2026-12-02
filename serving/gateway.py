@@ -5,9 +5,11 @@ import os
 import time
 import uuid
 from collections import Counter
+from contextlib import asynccontextmanager
 from dataclasses import dataclass
 from typing import Literal
 
+import anyio
 import httpx
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import PlainTextResponse, StreamingResponse
@@ -66,7 +68,8 @@ class Admission:
             raise HTTPException(429, 'admission queue full', headers={'Retry-After': '1'})
         self.pending += 1
         try:
-            await asyncio.wait_for(self.sem.acquire(), self.config.queue_timeout)
+            with anyio.fail_after(self.config.queue_timeout):
+                await self.sem.acquire()
             self.active += 1
         except TimeoutError as exc:
             raise HTTPException(503, 'admission queue timeout', headers={'Retry-After': '1'}) from exc
@@ -83,11 +86,37 @@ def mock_fragments(req):
     return ['Mock', ' response', ' for', ' gateway', ' testing', '.'][:req.max_tokens]
 
 
+class ManagedStreamingResponse(StreamingResponse):
+    """Finalize even if ASGI disconnects before the iterator is exhausted."""
+    def __init__(self, content, finish):
+        super().__init__(content, media_type='text/event-stream')
+        self.finish = finish
+
+    async def __call__(self, scope, receive, send):
+        try:
+            await super().__call__(scope, receive, send)
+        finally:
+            with anyio.CancelScope(shield=True):
+                try:
+                    await self.body_iterator.aclose()
+                finally:
+                    await self.finish('cancelled')
+
+
 def create_app(config=None, transport=None):
     config = config or Settings.from_env()
     gate = Admission(config)
     counts = Counter()
-    app = FastAPI(title='LLM Serving Lab', version='0.1.0')
+    @asynccontextmanager
+    async def lifespan(app):
+        headers = {'Authorization': f'Bearer {config.upstream_key}'} if config.upstream_key else {}
+        limits = httpx.Limits(max_connections=config.max_active, max_keepalive_connections=config.max_active)
+        async with httpx.AsyncClient(timeout=config.upstream_timeout, headers=headers,
+                                     limits=limits, transport=transport) as client:
+            app.state.upstream_client = client
+            yield
+
+    app = FastAPI(title='LLM Serving Lab', version='0.2.0', lifespan=lifespan)
     app.state.gate = gate
     app.state.counts = counts
 
@@ -119,7 +148,7 @@ def create_app(config=None, transport=None):
             counts['rejected'] += 1
             raise
         counts['accepted'] += 1
-        client = response = None
+        response = None
         finished = False
 
         async def finish(status):
@@ -130,13 +159,12 @@ def create_app(config=None, transport=None):
             counts[status] += 1
             counts['duration'] += time.perf_counter() - started
             counts['duration_count'] += 1
-            gate.release()
             try:
                 if response is not None:
-                    await response.aclose()
+                    with anyio.CancelScope(shield=True):
+                        await response.aclose()
             finally:
-                if client is not None:
-                    await client.aclose()
+                gate.release()
 
         try:
             if req.model == 'mock':
@@ -165,10 +193,9 @@ def create_app(config=None, transport=None):
                     finally:
                         await finish(status)
 
-                return StreamingResponse(mock_stream(), media_type='text/event-stream')
+                return ManagedStreamingResponse(mock_stream(), finish)
 
-            headers = {'Authorization': f'Bearer {config.upstream_key}'} if config.upstream_key else {}
-            client = httpx.AsyncClient(timeout=config.upstream_timeout, headers=headers, transport=transport)
+            client = app.state.upstream_client
             upstream = config.upstreams[req.model].rstrip('/') + '/chat/completions'
             request = client.build_request('POST', upstream, json=req.model_dump())
             response = await client.send(request, stream=True)
@@ -194,7 +221,7 @@ def create_app(config=None, transport=None):
                 finally:
                     await finish(status)
 
-            return StreamingResponse(relay(), media_type='text/event-stream')
+            return ManagedStreamingResponse(relay(), finish)
         except asyncio.CancelledError:
             await finish('cancelled')
             raise

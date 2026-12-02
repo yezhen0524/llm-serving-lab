@@ -1,0 +1,9 @@
+serving_active 0
+serving_pending 0
+serving_requests_accepted_total 48
+serving_requests_rejected_total 0
+serving_requests_completed_total 48
+serving_requests_failed_total 0
+serving_requests_cancelled_total 0
+serving_request_duration_seconds_sum 5.577941951
+serving_request_duration_seconds_count 48

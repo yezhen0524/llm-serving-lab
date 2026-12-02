@@ -1,0 +1,7 @@
+{
+  "requests": 12,
+  "tcp_connections": 1,
+  "all_responses_valid": true,
+  "no_active": true,
+  "synthetic_upstream": true
+}

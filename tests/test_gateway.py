@@ -70,7 +70,7 @@ def test_upstream_routing_and_sse():
         return httpx.Response(200, json={'model': data['model']})
     async def case():
         app = create_app(Settings({'demo': 'http://fake/v1'}), httpx.MockTransport(upstream))
-        async with httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url='http://test') as c:
+        async with app.router.lifespan_context(app), httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url='http://test') as c:
             assert (await c.post('/v1/chat/completions', json=req(model='demo'))).json()['model'] == 'demo'
             assert (await c.post('/v1/chat/completions', json=req(True, 'demo'))).text == 'data: [DONE]\n\n'
             assert app.state.gate.active == 0
@@ -80,7 +80,7 @@ def test_upstream_routing_and_sse():
 def test_upstream_error_releases_capacity():
     async def case():
         app = create_app(Settings({'demo': 'http://fake/v1'}), httpx.MockTransport(lambda r: httpx.Response(503)))
-        async with httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url='http://test') as c:
+        async with app.router.lifespan_context(app), httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url='http://test') as c:
             assert (await c.post('/v1/chat/completions', json=req(model='demo'))).status_code == 502
             assert app.state.gate.active == 0 and app.state.counts['failed'] == 1
     run(case())

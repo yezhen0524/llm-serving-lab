@@ -1,6 +1,6 @@
 # LLM Serving Lab
 
-A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.1.0 engineering baseline; not a production-ready platform.
+A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.2.0 engineering baseline; not a production-ready platform.
 
 ## Architecture
 
@@ -57,14 +57,20 @@ vLLM's official GPU installation requires Linux and has XPU-specific requirement
 - `/healthz`, `/v1/models`, `/v1/chat/completions`, `/metrics`.
 - Streaming (SSE) and nonstreaming mock output, model routing, upstream HTTP/SSE relay, status/error mapping.
 - Single-process bounded admission; 429 when full and 503 on admission timeout. Release capacity on completion, failure and cancellation paths.
-- Six automated CPU tests (including simultaneous admission) and 24 actual loopback HTTP streaming requests at concurrency four.
+- Ten automated CPU tests (including simultaneous admission) and 24 actual loopback HTTP streaming requests at concurrency four.
 - Closed-loop benchmark recording request IDs, status, error, first content latency, total latency, p50/p99, success rate and request throughput. No synthetic tokens-per-second metric.
 
 See [design notes](docs/design.md) for scope, risks, metric semantics and next milestones.
 
+## v0.2.0 validation
+
+- One HTTPX client per application lifespan; ASGI stream finalizer closes upstream responses and releases permits on disconnect or error.
+- CPU regression: 10 tests; 48/48 mock HTTP requests; pool probe: 12 sequential HTTP requests over one upstream TCP connection. See `results/` and `docs/learning/connection_pool.md`.
+- Run `python benchmarks/pool_probe.py` for an independent local synthetic upstream check. No real model used.
+
 ## Roadmap
 
-1. Stabilize SSE cancellation/failure behavior on real clients, reuse upstream connections, add structured logs, readiness and histogram metrics.
+1. Add structured logs, readiness and histogram metrics; extend disconnect tests to more real clients.
 2. Add a real model-serving backend and controlled benchmark for input/output token lengths, TTFT/TPOT, throughput and GPU memory; use reference engine scheduler rather than duplicate it.
 3. Add a Java/Spring Boot gateway or demonstrate equivalent production controls after the Python baseline is validated; compare measured overhead instead of assuming language choice determines throughput.
 4. Add per-model admission, cost-aware routing, retries only where safe, circuit breaking, observability dashboards, Docker/K8s deployment and an explicit security model. Benchmark under overload and verify recovery.
