@@ -22,12 +22,17 @@ class Message(BaseModel):
     content: str = Field(max_length=32000)
 
 
+class StreamOptions(BaseModel):
+    include_usage: bool = True
+
+
 class ChatRequest(BaseModel):
     model: str = Field(min_length=1, max_length=128)
     messages: list[Message] = Field(min_length=1, max_length=128)
     max_tokens: int = Field(default=32, ge=1, le=2048)
     stream: bool = False
     temperature: float = Field(default=0.0, ge=0, le=2)
+    stream_options: StreamOptions | None = None
 
 
 @dataclass(frozen=True)
@@ -119,7 +124,7 @@ def create_app(config=None, transport=None):
             app.state.upstream_client = client
             yield
 
-    app = FastAPI(title='LLM Serving Lab', version='0.3.0', lifespan=lifespan)
+    app = FastAPI(title='LLM Serving Lab', version='0.4.0', lifespan=lifespan)
     app.state.gate = gate
     app.state.counts = counts
 
@@ -202,7 +207,7 @@ def create_app(config=None, transport=None):
 
             client = app.state.upstream_client
             upstream = config.upstreams[req.model].rstrip('/') + '/chat/completions'
-            request = client.build_request('POST', upstream, json=req.model_dump())
+            request = client.build_request('POST', upstream, json=req.model_dump(exclude_none=True))
             response = await client.send(request, stream=True)
             if not response.is_success:
                 raise HTTPException(502, f'upstream HTTP {response.status_code}')

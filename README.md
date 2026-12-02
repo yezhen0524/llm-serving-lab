@@ -1,6 +1,6 @@
 # LLM Serving Lab
 
-A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.3.0 engineering baseline; not a production-ready platform.
+A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.4.0 engineering baseline; not a production-ready platform.
 
 ## Architecture
 
@@ -82,3 +82,7 @@ References: [vLLM installation](https://docs.vllm.ai/en/stable/getting_started/i
 `python -m benchmarks.overload --out artifacts/overload.json` runs a real local HTTP sweep against the synthetic backend with two active and two waiting slots. The gateway now exports cumulative admission-wait and finalized-request-duration histograms plus bounded rejection-reason counters. CPU tests: 12. See `results/overload_cpu.json` and `docs/learning/overload.md`. A successful-request percentile excludes failures and is not an end-to-end availability measure.
 
 The committed `results/overload_cpu.json` is a readable summary; `results/overload_cpu.json.gz` preserves every original row/trace losslessly. Reproduction commands write uncompressed full JSON.
+
+## v0.4.0: usage-aware SLO probe
+
+`python -m benchmarks.slo --model mock --requests 3 --concurrency 2` against the running gateway verifies the probe. For a compatible real model endpoint, set `SERVING_UPSTREAMS` and use its model name instead. The probe requests `stream_options.include_usage`, parses complete SSE events, and counts all submitted requests in SLO attainment. Token throughput is null unless every successful stream reports completion-token usage. Client first-content latency is not necessarily token-level TTFT. This release adds the integration/measurement path, not a verified pretrained model deployment. See [handoff](HANDOFF.md).

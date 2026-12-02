@@ -15,3 +15,8 @@
 
 - 12/12 tests. Real closed-loop synthetic HTTP sweep: 24 requests per case at concurrency 1/2/4/8; success counts 24/24/6/2 respectively. 429 indicates queue full; 503 indicates admission timeout. All cases drained; no production or GPU throughput claim.
 - Prometheus histogram exposition and rejection reason counters added. Real upstream, open-loop workloads, multi-worker quotas, XPU/CUDA and Java implementation remain pending.
+
+## v0.4.0 — Linux CPU
+
+- 15/15 pytest tests passed; mock loopback HTTP smoke 3/3 success and 3/3 within configured SLO, no token usage reported. MockTransport verifies usage forwarding, multi-line SSE, missing usage and truncation.
+- Real pretrained endpoint and GPU measurements not yet verified. No changes to user hardware or paid resources.

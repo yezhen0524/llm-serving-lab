@@ -1,0 +1,48 @@
+{
+  "model": "mock",
+  "concurrency": 2,
+  "max_tokens": 32,
+  "elapsed_seconds": 0.15053966199957358,
+  "ttft_slo_seconds": 1,
+  "e2e_slo_seconds": 10,
+  "summary": {
+    "requests": 3,
+    "successful": 3,
+    "slo_met": 3,
+    "slo_fraction": 1.0,
+    "slo_goodput_requests_per_second": 19.92830301431458,
+    "p99_first_content_seconds": 0.03485736199945677,
+    "p99_e2e_seconds": 0.08669868800006952,
+    "usage_coverage": 0,
+    "successful_output_tokens_per_second": null
+  },
+  "rows": [
+    {
+      "status": 200,
+      "success": true,
+      "first_content_seconds": 0.03485736199945677,
+      "last_content_seconds": 0.08593244999974559,
+      "completion_tokens": null,
+      "error": null,
+      "elapsed_seconds": 0.08669868800006952
+    },
+    {
+      "status": 200,
+      "success": true,
+      "first_content_seconds": 0.028292392000366817,
+      "last_content_seconds": 0.07895176500005618,
+      "completion_tokens": null,
+      "error": null,
+      "elapsed_seconds": 0.08011225900008867
+    },
+    {
+      "status": 200,
+      "success": true,
+      "first_content_seconds": 0.012603293999745802,
+      "last_content_seconds": 0.06290819399964676,
+      "completion_tokens": null,
+      "error": null,
+      "elapsed_seconds": 0.06365151699992566
+    }
+  ]
+}
