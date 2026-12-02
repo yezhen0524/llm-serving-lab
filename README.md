@@ -1,0 +1,72 @@
+# LLM Serving Lab
+
+A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.1.0 engineering baseline; not a production-ready platform.
+
+## Architecture
+
+```text
+HTTP client / load generator
+          |
+OpenAI-compatible chat API subset (FastAPI)
+          |
+Bounded admission + queue timeout
+          |
+Model-name routing ----> local synthetic mock
+          |-------------> configured OpenAI-compatible inference service
+          |
+Gateway metrics + benchmark JSON
+```
+
+## Run on Windows or Linux (CPU; no model download)
+
+Use a separate Python environment if dependencies are missing; do not change the existing GPU environment solely for the gateway.
+
+```powershell
+python -m pip install -e ".[test]"
+python -m pytest -q
+python -m uvicorn serving.gateway:app --host 127.0.0.1 --port 8000
+```
+
+In another terminal:
+
+```powershell
+python benchmarks/load.py --requests 24 --concurrency 4 --out artifacts/load.json
+Invoke-RestMethod http://127.0.0.1:8000/healthz
+```
+
+The `mock` model emits fixed synthetic text fragments. It is not a language model and its measured request rate cannot be interpreted as LLM token throughput. Tests and load measurements require no model downloads or credentials. See `results/mock_cpu_load.json` and `results/mock_cpu_metrics.txt` for an actual local HTTP run.
+
+## Connect a real serving engine later
+
+Provide a model ID matching the upstream model ID, and an API base URL ending in `/v1`. The gateway forwards a bounded subset of chat fields and raw upstream SSE. Example configuration (PowerShell):
+
+```powershell
+$env:SERVING_UPSTREAMS = '{"my-model":"http://127.0.0.1:9000/v1"}'
+$env:SERVING_MAX_ACTIVE = '2'
+$env:SERVING_MAX_PENDING = '8'
+$env:SERVING_QUEUE_TIMEOUT = '2'
+python -m uvicorn serving.gateway:app --host 127.0.0.1 --port 8000
+```
+
+Use `python benchmarks/load.py --model my-model` only after a real upstream is running. `SERVING_UPSTREAM_KEY` is optional and applies to configured upstreams; never commit secrets. No automatic external calls occur in mock mode. Do not expose this service publicly: it has no inbound authentication or TLS, no production security hardening, and no global distributed quota. Default is loopback-only.
+
+vLLM's official GPU installation requires Linux and has XPU-specific requirements. For the Windows laptop, leave the gateway native and select a compatible backend after validating the XPU environment. Do not assume vLLM or SGLang works on native Windows. Use Linux/WSL or a remote supported GPU only after device/driver compatibility checks.
+
+## Implemented and verified
+
+- `/healthz`, `/v1/models`, `/v1/chat/completions`, `/metrics`.
+- Streaming (SSE) and nonstreaming mock output, model routing, upstream HTTP/SSE relay, status/error mapping.
+- Single-process bounded admission; 429 when full and 503 on admission timeout. Release capacity on completion, failure and cancellation paths.
+- Six automated CPU tests (including simultaneous admission) and 24 actual loopback HTTP streaming requests at concurrency four.
+- Closed-loop benchmark recording request IDs, status, error, first content latency, total latency, p50/p99, success rate and request throughput. No synthetic tokens-per-second metric.
+
+See [design notes](docs/design.md) for scope, risks, metric semantics and next milestones.
+
+## Roadmap
+
+1. Stabilize SSE cancellation/failure behavior on real clients, reuse upstream connections, add structured logs, readiness and histogram metrics.
+2. Add a real model-serving backend and controlled benchmark for input/output token lengths, TTFT/TPOT, throughput and GPU memory; use reference engine scheduler rather than duplicate it.
+3. Add a Java/Spring Boot gateway or demonstrate equivalent production controls after the Python baseline is validated; compare measured overhead instead of assuming language choice determines throughput.
+4. Add per-model admission, cost-aware routing, retries only where safe, circuit breaking, observability dashboards, Docker/K8s deployment and an explicit security model. Benchmark under overload and verify recovery.
+
+References: [vLLM installation](https://docs.vllm.ai/en/stable/getting_started/installation/gpu/), [FastAPI streaming responses](https://fastapi.tiangolo.com/advanced/custom-response/).
