@@ -108,3 +108,7 @@ Study [Learning roadmap](docs/learning/README.md) and [six-lesson workbook](docs
 ## v0.9.0: backend contract
 
 `python -m benchmarks.contract_fixture` verifies direct and gateway model listing, nonstream and SSE usage/termination against a real loopback synthetic fixture. The opt-in `benchmarks.backend_contract` checks a user-configured local backend; passing does not prove model identity. 28 CPU/JDK tests passed. See [acceptance protocol](docs/backend_acceptance.md) and [Lab 8](docs/learning/practice_v090.md). Actual pretrained backend, Docker and GPU still pending.
+
+## Evidence review (v0.9.0 code freeze)
+
+Read [the engineering report and independent Lab 9](docs/technical_report.md): audited raw data, literature alignment, acceptance gates, and portfolio claims. No new runtime release or real-model claim.

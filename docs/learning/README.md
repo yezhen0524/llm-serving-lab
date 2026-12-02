@@ -22,3 +22,7 @@ Read [the new practice lab](practice_v080.md) after the core workbook. It includ
 ## V0.9 capstone and interview lab
 
 Read [the new capstone](practice_v090.md) after the previous practical lab. It includes a worked calculation, independent coding task, verified reference snippet, controlled research/design exercise and interview questions with answers.
+
+## Lab 9 — evidence review and portfolio defense
+
+Read [the engineering report, section 8](../technical_report.md#8-independent-learning-lab-9--evidence-review). Recompute SLO from raw data, defend the design and propose one controlled extension before making a resume claim.

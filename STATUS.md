@@ -48,3 +48,7 @@ Local full regression: 25/25 passed. Remote CI must be checked for the exact lat
 
 - 28/28 pytest. Actual direct/gateway loopback fixture contract passed both routes; negative tests reject missing usage/model and invalid counts/URLs. Fixture token counts are fabricated; no pretrained model run.
 - Added real-backend acceptance protocol and Lab 8. No Transformers/Docker, HF DNS unavailable; real-model/GPU/deployment gates pending.
+
+## Evidence review — 2026-12-02 (v0.9.0 code freeze)
+
+- Reran 28/28 local tests. Independently reconciled 18 trials and 288 saved HTTP requests with raw status, SLO, goodput, counters and drain evidence. Engineering report and Lab 9 added in docs/technical_report.md. No runtime code changed; pretrained/Docker/GPU gates pending.
