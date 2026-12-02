@@ -1,0 +1,16 @@
+# Serving Lab — guided learning / 学习路线
+
+Goal: explain, implement, test and defend a model-serving gateway, not merely run an API. Study in English first; Chinese notes clarify difficult points. Work through each lesson in the order: concept → worked example → source → exercise → reference answer → run. Before Dec 20, no manual setup is required.
+
+## Recommended sequence (about 12–16 focused hours, flexible)
+
+| Lesson | Topic | Source and companion notes | Evidence of mastery |
+|---|---|---|---|
+| 1 | Model serving, HTTP and SSE | `serving/gateway.py`, `benchmarks/slo.py` | explain a request end to end |
+| 2 | Admission and connection pooling | [connection pool](connection_pool.md) | predict 429/503 and prove release |
+| 3 | Overload, metrics and SLO | [overload](overload.md) | compute goodput and interpret p99 |
+| 4 | Java proxy and failure recovery | [Java gateway](java_gateway.md), [stream deadline](stream_deadline.md) | trace a disconnect and test it |
+| 5 | Open-loop benchmarking | `benchmarks/open_loop.py`, `results/open_loop_cpu.json` | compare offered rate and goodput |
+| 6 | Production boundaries and interview | `HANDOFF.md` | defend tradeoffs without overclaiming |
+
+Read [the workbook](workbook.md) for all six lessons with worked examples, exercises, reference answers and reproducible commands. The earlier companion notes preserve each version's original findings. Run commands from the repository root in an isolated compatible environment. No external service, GPU or model download is needed for lessons 1–5. Do not expose the demo server to a public network.

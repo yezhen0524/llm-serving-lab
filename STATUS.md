@@ -30,3 +30,8 @@
 
 - 20/20 tests (three new real Java HTTP tests). Upstream first event arrives before completion; full admission rejects with 429; stalled body read and downstream disconnect recover the sole slot by idle deadline. Java-to-Uvicorn one-repeat smoke: 12/12 successes on each path.
 - Read timeout is not total response deadline; no guarantee of immediate disconnect detection during read, downstream writes or body reads. No retry of partial response; client must check SSE DONE. No Docker CLI, real model, GPU or public deployment.
+
+## v0.7.0 — Linux CPU / JDK 21
+
+- 22/22 local pytest tests passed; fixed-rate open-loop HTTP experiment with 24 requests per offered rate 8/16/40, success 24/24/11, SLO fraction 100%/100%/45.83%, goodput 8.00/15.34/15.03 requests/s. 13 queue timeouts at 40; drained active/pending=0. Synthetic backend only, no token throughput. Raw gzip and summary in results/.
+- Six-lesson learning workbook and roadmap added. No Docker CLI, Transformers/pretrained endpoint or GPU; deployment remains unverified. No laptop or paid compute used.

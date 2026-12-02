@@ -1,6 +1,6 @@
 # LLM Serving Lab
 
-A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.6.0 engineering baseline; not a production-ready platform.
+A local-first inference gateway for studying real model-serving systems: admission control, streaming, routing, observability and load testing. Independent from the inference-research repository. Status: v0.7.0 engineering baseline; not a production-ready platform.
 
 ## Architecture
 
@@ -94,3 +94,9 @@ JDK 21 (no Maven dependencies): `javac -d artifacts/java java/Gateway.java`, the
 ## v0.6.0: Java stream read deadline
 
 Optional sixth Java CLI argument `read-idle-ms` (default 30000) bounds each upstream body read after headers. Timeout cancels the read and closes the stream; the client may see HTTP 200 with incomplete SSE, so check DONE. No retry after partial content. Actual loopback tests verify early streaming, 429, stalled-read recovery and downstream disconnect recovery by deadline. 20 tests passed; Java-to-Uvicorn smoke 12/12 per path. Raw data in `results/java_v06_smoke.json.gz`. This is not a total stream, downstream write or request body deadline. Immediate disconnect detection while blocked is not guaranteed. Docker remains unbuilt; no real model/GPU or production verification.
+
+## v0.7.0: fixed-rate load and learning workbook
+
+Open-loop benchmark: start the gateway with `SERVING_UPSTREAMS='{}' SERVING_MAX_ACTIVE=2 SERVING_MAX_PENDING=2 SERVING_QUEUE_TIMEOUT=.04 SERVING_MOCK_DELAY=.02 python -m uvicorn serving.gateway:app --host 127.0.0.1 --port 8000` (Linux shell; set equivalent env vars in PowerShell). Then run `python -m benchmarks.open_loop --rate 8 16 40 --requests 24`. Scheduled arrivals are independent of completion; launch lag contributes to SLO. Recorded mock success counts 24/24/11; at 40/s, 13 admission timeouts. Goodput includes drain. See `results/open_loop_cpu.json` and the gzip archive. 22 local tests passed. No real LLM throughput or production capacity claim.
+
+Study [Learning roadmap](docs/learning/README.md) and [six-lesson workbook](docs/learning/workbook.md): concepts, worked examples, source tours, exercises, reference answers and reproducible commands.
