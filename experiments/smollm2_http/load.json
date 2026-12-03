@@ -1,0 +1,2058 @@
+{
+  "case": {
+    "prompt": "The most important thing about a public library is",
+    "input_ids": [
+      504,
+      768,
+      1070,
+      2775,
+      563,
+      253,
+      1360,
+      4971,
+      314
+    ],
+    "output_ids": [
+      338,
+      357,
+      314,
+      253,
+      1379,
+      837,
+      701,
+      416
+    ],
+    "text": " that it is a place where people can",
+    "reason": "length"
+  },
+  "active_limit": 1,
+  "pending_limit": 1,
+  "queue_timeout_s": 0.2,
+  "trials": [
+    {
+      "rate": 1,
+      "rows": [
+        {
+          "i": 0,
+          "lag_s": 0.003978629000016554,
+          "completed_at_s": 0.5528121820000251,
+          "ok": true,
+          "first_content_s": 0.08682811000005586,
+          "e2e_s": 0.5488096179999502,
+          "id_arrival_s": [
+            0.08682811000005586,
+            0.1557903420000457,
+            0.2257344079999939,
+            0.3032772990000012,
+            0.36245466599996234,
+            0.4237794150000127,
+            0.4866239540000379,
+            0.5473645780000425
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 1,
+          "lag_s": 0.001022667000029287,
+          "completed_at_s": 1.492909090000012,
+          "ok": true,
+          "first_content_s": 0.09876852400009284,
+          "e2e_s": 0.4918631479999931,
+          "id_arrival_s": [
+            0.09876852400009284,
+            0.15279518400006964,
+            0.2090037630000552,
+            0.2632144579999931,
+            0.3225871050000251,
+            0.3804857879999872,
+            0.4342311890000019,
+            0.4907735340000272
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 2,
+          "lag_s": 0.0008332200000040757,
+          "completed_at_s": 2.4908456600001045,
+          "ok": true,
+          "first_content_s": 0.09152239000002282,
+          "e2e_s": 0.4899881940000341,
+          "id_arrival_s": [
+            0.09152239000002282,
+            0.15110179200007678,
+            0.21149497100009285,
+            0.26721046000000115,
+            0.3216333750000331,
+            0.3754404080000313,
+            0.43435082000007696,
+            0.48879818099999284
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 3,
+          "lag_s": 0.0007681110000703484,
+          "completed_at_s": 3.4776222930000813,
+          "ok": true,
+          "first_content_s": 0.08483141800002159,
+          "e2e_s": 0.4768334020000111,
+          "id_arrival_s": [
+            0.08483141800002159,
+            0.13910365900005672,
+            0.1948410810000496,
+            0.2496771119999721,
+            0.30821022600002834,
+            0.3640871950000246,
+            0.41886078900006396,
+            0.4757599519999758
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 4,
+          "lag_s": 0.0016441720000557325,
+          "completed_at_s": 4.47985845200003,
+          "ok": true,
+          "first_content_s": 0.09070994800003973,
+          "e2e_s": 0.4781926770000382,
+          "id_arrival_s": [
+            0.09070994800003973,
+            0.14580083299995295,
+            0.1996691079999664,
+            0.2530151690000366,
+            0.31041366199997356,
+            0.3661480759999449,
+            0.4211042219999399,
+            0.4771073489999935
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 5,
+          "lag_s": 0.0008615640000471103,
+          "completed_at_s": 5.523756253000101,
+          "ok": true,
+          "first_content_s": 0.09649325500004124,
+          "e2e_s": 0.522873718000028,
+          "id_arrival_s": [
+            0.09649325500004124,
+            0.15586476099997526,
+            0.21337972799994986,
+            0.2740915900000118,
+            0.3339181200000212,
+            0.39427161100002195,
+            0.45585358200003157,
+            0.5217522870000266
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 6,
+          "lag_s": 0.002902478000009978,
+          "completed_at_s": 6.484723168000073,
+          "ok": true,
+          "first_content_s": 0.08886971100002938,
+          "e2e_s": 0.48179881700002625,
+          "id_arrival_s": [
+            0.08886971100002938,
+            0.14737185000001318,
+            0.2029555149999851,
+            0.2571733080000058,
+            0.3118193740000379,
+            0.3686737619999576,
+            0.4229413169999816,
+            0.4805445490000011
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 7,
+          "lag_s": 0.001663124000060634,
+          "completed_at_s": 7.541247475000091,
+          "ok": true,
+          "first_content_s": 0.08891052199999194,
+          "e2e_s": 0.5395617869999114,
+          "id_arrival_s": [
+            0.08891052199999194,
+            0.14698130199997195,
+            0.20458750299997064,
+            0.2644655399999465,
+            0.3455008919999045,
+            0.4078732589999845,
+            0.46866348699995797,
+            0.538098548999983
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 8,
+          "lag_s": 0.0011685960000704654,
+          "completed_at_s": 8.572176164000098,
+          "ok": true,
+          "first_content_s": 0.10378885699992679,
+          "e2e_s": 0.5709867580000036,
+          "id_arrival_s": [
+            0.10378885699992679,
+            0.1679337680000117,
+            0.22913120800001252,
+            0.29151821999994354,
+            0.37522827700001926,
+            0.4438400139999885,
+            0.5059961140000269,
+            0.5703400500000271
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 9,
+          "lag_s": 0.0009992940000529416,
+          "completed_at_s": 9.541900467000005,
+          "ok": true,
+          "first_content_s": 0.1053339299999152,
+          "e2e_s": 0.5408794599999283,
+          "id_arrival_s": [
+            0.1053339299999152,
+            0.1658221699999558,
+            0.22462411099991186,
+            0.28716479499996694,
+            0.3461487820000002,
+            0.4053182330000027,
+            0.4661857129999589,
+            0.5396351570000206
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        }
+      ],
+      "elapsed_s": 9.542036078000024,
+      "slo_met": 10,
+      "goodput": 1.0479943607691709,
+      "status_counts": {
+        "200": 10
+      },
+      "before": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 1,
+        "serving_requests_rejected_total": 0,
+        "serving_requests_completed_total": 1,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      },
+      "after": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 11,
+        "serving_requests_rejected_total": 0,
+        "serving_requests_completed_total": 11,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      }
+    },
+    {
+      "rate": 8,
+      "rows": [
+        {
+          "i": 0,
+          "lag_s": 0.0003177610000193454,
+          "completed_at_s": 0.5669059310000648,
+          "ok": true,
+          "first_content_s": 0.11389957999995204,
+          "e2e_s": 0.5665695809999534,
+          "id_arrival_s": [
+            0.11389957999995204,
+            0.17656862000001183,
+            0.24285754699997142,
+            0.31047237799998584,
+            0.3815994709999586,
+            0.44345407299999806,
+            0.5044506970000384,
+            0.5654212299999699
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 1,
+          "lag_s": 0.0011966220000658723,
+          "completed_at_s": 0.33090094400006365,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 503
+        },
+        {
+          "i": 2,
+          "lag_s": 0.0019701810000469777,
+          "completed_at_s": 0.25379333199998655,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 3,
+          "lag_s": 0.00040190599997913523,
+          "completed_at_s": 1.1640592400000287,
+          "ok": true,
+          "first_content_s": 0.30604683800004295,
+          "e2e_s": 0.7886370139999599,
+          "id_arrival_s": [
+            0.30604683800004295,
+            0.37000987500005067,
+            0.4626789620000409,
+            0.5456378769999901,
+            0.6074405729999626,
+            0.6692637500000274,
+            0.7293003309999904,
+            0.7876685490000455
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 4,
+          "lag_s": 0.0007406770000670804,
+          "completed_at_s": 0.5028885179999634,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 5,
+          "lag_s": 0.0004540510000197173,
+          "completed_at_s": 0.8280692280000039,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 503
+        },
+        {
+          "i": 6,
+          "lag_s": 0.0007448050000675721,
+          "completed_at_s": 0.7527949820000686,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 7,
+          "lag_s": 0.0005498450000231969,
+          "completed_at_s": 1.0788156910000453,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 503
+        },
+        {
+          "i": 8,
+          "lag_s": 0.0008815099999992526,
+          "completed_at_s": 1.003250749000017,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 9,
+          "lag_s": 0.0003237130000570687,
+          "completed_at_s": 1.6664033170000039,
+          "ok": true,
+          "first_content_s": 0.13934277399994244,
+          "e2e_s": 0.5410578419999865,
+          "id_arrival_s": [
+            0.13934277399994244,
+            0.19734861500000989,
+            0.254735170999993,
+            0.30863500099997054,
+            0.3618066919999592,
+            0.4165540479999663,
+            0.4733321620000197,
+            0.5394244420000405
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        }
+      ],
+      "elapsed_s": 1.666586594000023,
+      "slo_met": 3,
+      "goodput": 1.800086482634912,
+      "status_counts": {
+        "200": 3,
+        "503": 3,
+        "429": 4
+      },
+      "before": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 11,
+        "serving_requests_rejected_total": 0,
+        "serving_requests_completed_total": 11,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      },
+      "after": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 14,
+        "serving_requests_rejected_total": 7,
+        "serving_requests_completed_total": 14,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      }
+    },
+    {
+      "rate": 8,
+      "rows": [
+        {
+          "i": 0,
+          "lag_s": 0.0004009790000054636,
+          "completed_at_s": 0.5313403930000504,
+          "ok": true,
+          "first_content_s": 0.092088418000003,
+          "e2e_s": 0.5309207770000057,
+          "id_arrival_s": [
+            0.092088418000003,
+            0.152138837999928,
+            0.20840706199999204,
+            0.27452456000003167,
+            0.34836820199996055,
+            0.41141083499996967,
+            0.4712207100000114,
+            0.5295524949999617
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 1,
+          "lag_s": 0.001474352000059298,
+          "completed_at_s": 0.3291211270000076,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 503
+        },
+        {
+          "i": 2,
+          "lag_s": 0.0008216040000661451,
+          "completed_at_s": 0.2528287070000488,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 3,
+          "lag_s": 0.0006206350000184102,
+          "completed_at_s": 1.0613548090000222,
+          "ok": true,
+          "first_content_s": 0.2417147250000653,
+          "e2e_s": 0.6857138530000384,
+          "id_arrival_s": [
+            0.2417147250000653,
+            0.30795609500000865,
+            0.3706915239999944,
+            0.43723252400002366,
+            0.49381705100006457,
+            0.5557717830000684,
+            0.6228189180000072,
+            0.6846736429999964
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 4,
+          "lag_s": 0.0012279530000114391,
+          "completed_at_s": 0.5034832640000104,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 5,
+          "lag_s": 0.0008396160000074815,
+          "completed_at_s": 0.8286177660000931,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 503
+        },
+        {
+          "i": 6,
+          "lag_s": 0.0016209730000582567,
+          "completed_at_s": 0.7535239720000391,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 7,
+          "lag_s": 0.0011245320000625725,
+          "completed_at_s": 1.6553522359999988,
+          "ok": true,
+          "first_content_s": 0.29456592299993645,
+          "e2e_s": 0.7792067039999893,
+          "id_arrival_s": [
+            0.29456592299993645,
+            0.3642510259999199,
+            0.43691902199998367,
+            0.5060481309999432,
+            0.572394137999936,
+            0.6398978389999002,
+            0.7086086690000002,
+            0.7780753779999259
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 8,
+          "lag_s": 0.0004260110000586792,
+          "completed_at_s": 1.0022582650000231,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 9,
+          "lag_s": 0.0008833580000100483,
+          "completed_at_s": 1.329201077000107,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 503
+        }
+      ],
+      "elapsed_s": 1.6555379010000024,
+      "slo_met": 3,
+      "goodput": 1.8120998608294596,
+      "status_counts": {
+        "200": 3,
+        "503": 3,
+        "429": 4
+      },
+      "before": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 14,
+        "serving_requests_rejected_total": 7,
+        "serving_requests_completed_total": 14,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      },
+      "after": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 17,
+        "serving_requests_rejected_total": 14,
+        "serving_requests_completed_total": 17,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      }
+    },
+    {
+      "rate": 1,
+      "rows": [
+        {
+          "i": 0,
+          "lag_s": 0.00036206200002197875,
+          "completed_at_s": 0.6181964639999933,
+          "ok": true,
+          "first_content_s": 0.10369058899993888,
+          "e2e_s": 0.6178155840000272,
+          "id_arrival_s": [
+            0.10369058899993888,
+            0.184905179999987,
+            0.25270929199996317,
+            0.32564166899999236,
+            0.42370615499999076,
+            0.4877936860000318,
+            0.5564375459999837,
+            0.615424116999975
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 1,
+          "lag_s": 0.0012743940000063958,
+          "completed_at_s": 1.538683577000029,
+          "ok": true,
+          "first_content_s": 0.09969903299997895,
+          "e2e_s": 0.5373890729999857,
+          "id_arrival_s": [
+            0.09969903299997895,
+            0.16297989999998208,
+            0.22244465400001445,
+            0.28462576099991566,
+            0.34639292499991825,
+            0.40524110499995913,
+            0.46412979599995197,
+            0.5364249450000216
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 2,
+          "lag_s": 0.0015926119999676303,
+          "completed_at_s": 2.5007106819999763,
+          "ok": true,
+          "first_content_s": 0.10026517999995121,
+          "e2e_s": 0.49909746000002997,
+          "id_arrival_s": [
+            0.10026517999995121,
+            0.16025175699996907,
+            0.21927836099996512,
+            0.2747621280000203,
+            0.3323976220000304,
+            0.3900864749999755,
+            0.44468615200003114,
+            0.49801271299998007
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 3,
+          "lag_s": 0.0016463650000559937,
+          "completed_at_s": 3.501943167000036,
+          "ok": true,
+          "first_content_s": 0.09416289199998573,
+          "e2e_s": 0.5002758519999588,
+          "id_arrival_s": [
+            0.09416289199998573,
+            0.15395157499995094,
+            0.20666942999991988,
+            0.2613600919999044,
+            0.31607914599999276,
+            0.3803023179999627,
+            0.44083846799992443,
+            0.499027051999974
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 4,
+          "lag_s": 0.0008299849999957587,
+          "completed_at_s": 4.510317025000063,
+          "ok": true,
+          "first_content_s": 0.09262482300005104,
+          "e2e_s": 0.5094673710000279,
+          "id_arrival_s": [
+            0.09262482300005104,
+            0.15128164999998717,
+            0.20783633300004567,
+            0.26871686300000874,
+            0.33200938699997096,
+            0.39116644499995346,
+            0.450185327999975,
+            0.5086891979999564
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 5,
+          "lag_s": 0.001249040000061541,
+          "completed_at_s": 5.49945181999999,
+          "ok": true,
+          "first_content_s": 0.10192662199995084,
+          "e2e_s": 0.49818078600003446,
+          "id_arrival_s": [
+            0.10192662199995084,
+            0.15889529000003222,
+            0.21399483799996233,
+            0.2704170959999601,
+            0.32715290700002697,
+            0.3824663719999535,
+            0.4400950949999469,
+            0.4970267270000477
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 6,
+          "lag_s": 0.0013169759999982489,
+          "completed_at_s": 6.517432788000065,
+          "ok": true,
+          "first_content_s": 0.10267896700008805,
+          "e2e_s": 0.5160940690000189,
+          "id_arrival_s": [
+            0.10267896700008805,
+            0.15961023900001692,
+            0.2156757480000806,
+            0.2778418730000567,
+            0.33919259000003876,
+            0.3979989590000059,
+            0.4554504050000787,
+            0.514923465000038
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 7,
+          "lag_s": 0.0012976330000356029,
+          "completed_at_s": 7.531722420000051,
+          "ok": true,
+          "first_content_s": 0.09634118999997554,
+          "e2e_s": 0.5304039860000103,
+          "id_arrival_s": [
+            0.09634118999997554,
+            0.15406126999994285,
+            0.20966631800001778,
+            0.2668493029999581,
+            0.3269995130000325,
+            0.3939749840000104,
+            0.4670047629999772,
+            0.5291596319999599
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 8,
+          "lag_s": 0.0015369569999847954,
+          "completed_at_s": 8.492972037000072,
+          "ok": true,
+          "first_content_s": 0.09645224399992003,
+          "e2e_s": 0.49141470899996875,
+          "id_arrival_s": [
+            0.09645224399992003,
+            0.15690621399994598,
+            0.21595074099991507,
+            0.2742159790000187,
+            0.3273553379999612,
+            0.3812988699999096,
+            0.43452166899999156,
+            0.4905149919999303
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 9,
+          "lag_s": 0.000798809999992045,
+          "completed_at_s": 9.48613978800006,
+          "ok": true,
+          "first_content_s": 0.09129966099999365,
+          "e2e_s": 0.48532031700005973,
+          "id_arrival_s": [
+            0.09129966099999365,
+            0.14727928900003917,
+            0.2023799340000778,
+            0.25830349400007435,
+            0.3157967570000437,
+            0.3716635900000256,
+            0.42916484500005936,
+            0.48428820800006633
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        }
+      ],
+      "elapsed_s": 9.486270041000012,
+      "slo_met": 10,
+      "goodput": 1.0541551059351704,
+      "status_counts": {
+        "200": 10
+      },
+      "before": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 17,
+        "serving_requests_rejected_total": 14,
+        "serving_requests_completed_total": 17,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      },
+      "after": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 27,
+        "serving_requests_rejected_total": 14,
+        "serving_requests_completed_total": 27,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      }
+    },
+    {
+      "rate": 1,
+      "rows": [
+        {
+          "i": 0,
+          "lag_s": 0.0003050020000046061,
+          "completed_at_s": 0.49571576999994704,
+          "ok": true,
+          "first_content_s": 0.09105386499993529,
+          "e2e_s": 0.4953929309999694,
+          "id_arrival_s": [
+            0.09105386499993529,
+            0.14597254399996018,
+            0.20175386199991863,
+            0.25935093900000084,
+            0.3172983449999265,
+            0.37585929900001247,
+            0.43569590399999925,
+            0.49463299599995025
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 1,
+          "lag_s": 0.0008654209999576779,
+          "completed_at_s": 1.5408195579999528,
+          "ok": true,
+          "first_content_s": 0.0956303460000072,
+          "e2e_s": 0.5399323640000375,
+          "id_arrival_s": [
+            0.0956303460000072,
+            0.1660497430000305,
+            0.22336981900002684,
+            0.2809659450000481,
+            0.34202642200000355,
+            0.4060990259999926,
+            0.4710883269999613,
+            0.5387181460000647
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 2,
+          "lag_s": 0.0015634449999879507,
+          "completed_at_s": 2.5552958340000487,
+          "ok": true,
+          "first_content_s": 0.10099578399990605,
+          "e2e_s": 0.5537098669999523,
+          "id_arrival_s": [
+            0.10099578399990605,
+            0.18265179899992745,
+            0.24623152699996353,
+            0.3101556609999534,
+            0.3707228429999532,
+            0.4296966289999773,
+            0.49180694099993616,
+            0.5523018209999009
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 3,
+          "lag_s": 0.0011548029999630671,
+          "completed_at_s": 3.5497430359999953,
+          "ok": true,
+          "first_content_s": 0.08635036800001217,
+          "e2e_s": 0.5485674430000245,
+          "id_arrival_s": [
+            0.08635036800001217,
+            0.15252434000001358,
+            0.21185179999997672,
+            0.2730017599999428,
+            0.3426566880000337,
+            0.40086032299996077,
+            0.47012615899996035,
+            0.5474100179999368
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 4,
+          "lag_s": 0.001635925999948995,
+          "completed_at_s": 4.548938226000018,
+          "ok": true,
+          "first_content_s": 0.09335731399994529,
+          "e2e_s": 0.5472767929999236,
+          "id_arrival_s": [
+            0.09335731399994529,
+            0.15692533099991124,
+            0.2199082909999106,
+            0.2800202129999434,
+            0.34063277699999617,
+            0.4046812049999744,
+            0.4727747949999639,
+            0.5459059469999374
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 5,
+          "lag_s": 0.000756511999952636,
+          "completed_at_s": 5.546199010999999,
+          "ok": true,
+          "first_content_s": 0.09796075600002041,
+          "e2e_s": 0.5453996850000067,
+          "id_arrival_s": [
+            0.09796075600002041,
+            0.16168466900001022,
+            0.22823165299996617,
+            0.28917019499999697,
+            0.3527197939999951,
+            0.41488850799999,
+            0.4805185379999557,
+            0.5441190980000101
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 6,
+          "lag_s": 0.0010954370000035851,
+          "completed_at_s": 6.688519941999971,
+          "ok": true,
+          "first_content_s": 0.11809711499995501,
+          "e2e_s": 0.6873600289999331,
+          "id_arrival_s": [
+            0.11809711499995501,
+            0.17814637399999356,
+            0.2541437169999199,
+            0.3636882529999639,
+            0.42956587599996965,
+            0.5554631139999628,
+            0.6263552350000055,
+            0.6864993539999205
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 7,
+          "lag_s": 0.0013353230000348049,
+          "completed_at_s": 7.556125157999986,
+          "ok": true,
+          "first_content_s": 0.10352168499991876,
+          "e2e_s": 0.554768883999941,
+          "id_arrival_s": [
+            0.10352168499991876,
+            0.16555791399991904,
+            0.2266510910000079,
+            0.29708829799994874,
+            0.35584669100001065,
+            0.420961358999989,
+            0.4851915909999889,
+            0.5537581469999395
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 8,
+          "lag_s": 0.0013710079999782465,
+          "completed_at_s": 8.549476129000027,
+          "ok": true,
+          "first_content_s": 0.10385246099997403,
+          "e2e_s": 0.5480847310000172,
+          "id_arrival_s": [
+            0.10385246099997403,
+            0.168675181000026,
+            0.23661024700004418,
+            0.29863224300004276,
+            0.35906237699998655,
+            0.4201148120000653,
+            0.4821622120000484,
+            0.5471965950000595
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 9,
+          "lag_s": 0.0014281920000485115,
+          "completed_at_s": 9.537228331000051,
+          "ok": true,
+          "first_content_s": 0.10366542799999934,
+          "e2e_s": 0.5357785969999895,
+          "id_arrival_s": [
+            0.10366542799999934,
+            0.16617582399999264,
+            0.22677862299997287,
+            0.28710645499995735,
+            0.3431395049999537,
+            0.40005088700002034,
+            0.4585218490000216,
+            0.5349269559999357
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        }
+      ],
+      "elapsed_s": 9.537386315000049,
+      "slo_met": 10,
+      "goodput": 1.048505289575234,
+      "status_counts": {
+        "200": 10
+      },
+      "before": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 27,
+        "serving_requests_rejected_total": 14,
+        "serving_requests_completed_total": 27,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      },
+      "after": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 37,
+        "serving_requests_rejected_total": 14,
+        "serving_requests_completed_total": 37,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      }
+    },
+    {
+      "rate": 8,
+      "rows": [
+        {
+          "i": 0,
+          "lag_s": 0.00038158500001372886,
+          "completed_at_s": 0.5498615010000094,
+          "ok": true,
+          "first_content_s": 0.11016497499997513,
+          "e2e_s": 0.5494623100000808,
+          "id_arrival_s": [
+            0.11016497499997513,
+            0.16736347599999135,
+            0.23098284399998192,
+            0.2955790690000413,
+            0.36591939699997056,
+            0.4278163380000706,
+            0.49079741100001684,
+            0.5487195090000796
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 1,
+          "lag_s": 0.0006193919999759601,
+          "completed_at_s": 0.32900166700005684,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 503
+        },
+        {
+          "i": 2,
+          "lag_s": 0.000860338000052252,
+          "completed_at_s": 0.2531946159999734,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 3,
+          "lag_s": 0.0006406920000472383,
+          "completed_at_s": 1.0613720139999714,
+          "ok": true,
+          "first_content_s": 0.2707507610000448,
+          "e2e_s": 0.6857107710000037,
+          "id_arrival_s": [
+            0.2707507610000448,
+            0.3270707310000489,
+            0.3850677560000122,
+            0.4512565640000048,
+            0.5110911159999887,
+            0.5707850890000827,
+            0.6280460530000482,
+            0.6847921500000211
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 4,
+          "lag_s": 0.0010324219999802153,
+          "completed_at_s": 0.5029116860000613,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 5,
+          "lag_s": 0.0004096490000620179,
+          "completed_at_s": 0.8276283149999699,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 503
+        },
+        {
+          "i": 6,
+          "lag_s": 0.0006853610000234767,
+          "completed_at_s": 0.7530639049999763,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 7,
+          "lag_s": 0.0012242940000533054,
+          "completed_at_s": 1.5605667030000632,
+          "ok": true,
+          "first_content_s": 0.27493461400001706,
+          "e2e_s": 0.6843212380000523,
+          "id_arrival_s": [
+            0.27493461400001706,
+            0.3349993970000469,
+            0.40028470200002175,
+            0.46001430800004073,
+            0.5171728349999967,
+            0.573043015000053,
+            0.6278612749999866,
+            0.683220798000093
+          ],
+          "ids": [
+            338,
+            357,
+            314,
+            253,
+            1379,
+            837,
+            701,
+            416
+          ],
+          "text": " that it is a place where people can",
+          "usage_events": [
+            {
+              "prompt_tokens": 9,
+              "completion_tokens": 8,
+              "total_tokens": 17
+            }
+          ],
+          "finish_reasons": [
+            "length"
+          ],
+          "done": true,
+          "slo_met": true,
+          "status": 200,
+          "scheduled_slo": true
+        },
+        {
+          "i": 8,
+          "lag_s": 0.0007385239999848636,
+          "completed_at_s": 1.0026324489999752,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 429
+        },
+        {
+          "i": 9,
+          "lag_s": 0.0009005230000411757,
+          "completed_at_s": 1.3284193590000086,
+          "ok": false,
+          "scheduled_slo": false,
+          "status": 503
+        }
+      ],
+      "elapsed_s": 1.5607343410000567,
+      "slo_met": 3,
+      "goodput": 1.9221720962952087,
+      "status_counts": {
+        "200": 3,
+        "503": 3,
+        "429": 4
+      },
+      "before": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 37,
+        "serving_requests_rejected_total": 14,
+        "serving_requests_completed_total": 37,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      },
+      "after": {
+        "serving_active": 0,
+        "serving_pending": 0,
+        "serving_requests_accepted_total": 40,
+        "serving_requests_rejected_total": 21,
+        "serving_requests_completed_total": 40,
+        "serving_requests_failed_total": 0,
+        "serving_requests_cancelled_total": 0
+      }
+    }
+  ]
+}

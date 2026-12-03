@@ -1,0 +1,2232 @@
+{
+  "reference": {
+    "pin": {
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+      "files": {
+        "model.safetensors": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+        "config.json": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+        "generation_config.json": "2056c988e990b0d13670f63f2f3b87b3b6d07edaf7a3416998ba27dab2d8a059",
+        "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+        "tokenizer_config.json": "4bb9af56a342753d39374f4016a16574cab299fe088e896f425ce3c433f61424",
+        "special_tokens_map.json": "e786b595b9a23148bf1630df78d9037a048ea671e48bfd3549a1e3c233742bb3",
+        "merges.txt": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+        "vocab.json": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+      }
+    },
+    "workloads": [
+      {
+        "prompt": "The most important thing about a public library is",
+        "input_ids": [
+          504,
+          768,
+          1070,
+          2775,
+          563,
+          253,
+          1360,
+          4971,
+          314
+        ],
+        "output_ids": [
+          338,
+          357,
+          314,
+          253,
+          1379,
+          837,
+          701,
+          416
+        ],
+        "text": " that it is a place where people can",
+        "reason": "length"
+      },
+      {
+        "prompt": "Memory bandwidth determines how quickly a processor can read data. Memory bandwidth determines how quickly a processor can read data. Memory bandwidth determines how quickly a processor can read data. Memory bandwidth determines how quickly a processor can read data. Memory bandwidth determines how quickly a processor can read data. Memory bandwidth determines how quickly a processor can read data. ",
+        "input_ids": [
+          26741,
+          20090,
+          12783,
+          638,
+          3112,
+          253,
+          15595,
+          416,
+          1012,
+          940,
+          30,
+          16128,
+          20090,
+          12783,
+          638,
+          3112,
+          253,
+          15595,
+          416,
+          1012,
+          940,
+          30,
+          16128,
+          20090,
+          12783,
+          638,
+          3112,
+          253,
+          15595,
+          416,
+          1012,
+          940,
+          30,
+          16128,
+          20090,
+          12783,
+          638,
+          3112,
+          253,
+          15595,
+          416,
+          1012,
+          940,
+          30,
+          16128,
+          20090,
+          12783,
+          638,
+          3112,
+          253,
+          15595,
+          416,
+          1012,
+          940,
+          30,
+          16128,
+          20090,
+          12783,
+          638,
+          3112,
+          253,
+          15595,
+          416,
+          1012,
+          940,
+          30,
+          216
+        ],
+        "output_ids": [
+          33,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "text": "10000000",
+        "reason": "length"
+      },
+      {
+        "prompt": "The train crosses the river and follows the old road. The train crosses the river and follows the old road. The train crosses the river and follows the old road. The train crosses the river and follows the old road. The train crosses the river and follows the old road. The train crosses the river and follows the old road. The train crosses the river and follows the old road. The train crosses the river and follows the old road. The train crosses the river and follows the old road. The train crosses the river and follows the old road. The train crosses the river and follows the old road. The train crosses the river and follows the old road. ",
+        "input_ids": [
+          504,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626,
+          284,
+          5558,
+          260,
+          1573,
+          3398,
+          30,
+          216
+        ],
+        "output_ids": [
+          33,
+          32,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626
+        ],
+        "text": "10. The train crosses the river",
+        "reason": "length"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "repeat": 0,
+      "case": 0,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.0876747060000298,
+      "e2e_s": 0.5219744130000663,
+      "id_arrival_s": [
+        0.0876747060000298,
+        0.15378487200007385,
+        0.22751224600006026,
+        0.28606632000003174,
+        0.3486460610000677,
+        0.4041220350000003,
+        0.46338274900006127,
+        0.5213661320000256
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 0,
+      "case": 0,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.08397000200000093,
+      "e2e_s": 0.4668047629999137,
+      "id_arrival_s": [
+        0.08397000200000093,
+        0.1389121999999361,
+        0.19547486799990565,
+        0.2501107969999339,
+        0.30866622299993196,
+        0.36159103699992556,
+        0.4136225629999899,
+        0.46575681100000565
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 0,
+      "case": 1,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.1870177750000721,
+      "e2e_s": 0.5898623870000392,
+      "id_arrival_s": [
+        0.1870177750000721,
+        0.24624166600005992,
+        0.30212582800004384,
+        0.3627944140000636,
+        0.42003803099999004,
+        0.4781378160000713,
+        0.5335494390000122,
+        0.588611664000041
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 0,
+      "case": 1,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.18734659300002932,
+      "e2e_s": 0.6021783229999755,
+      "id_arrival_s": [
+        0.18734659300002932,
+        0.24386483600005704,
+        0.29980256800001825,
+        0.35307320000003983,
+        0.42088400099999035,
+        0.47412084200004756,
+        0.5323289080000677,
+        0.6013504469999589
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 0,
+      "case": 2,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.36854613200000585,
+      "e2e_s": 0.7572253700000147,
+      "id_arrival_s": [
+        0.36854613200000585,
+        0.4226984370000082,
+        0.47890009799994004,
+        0.5319036329999562,
+        0.5862710169999445,
+        0.6403444950000221,
+        0.6933061569999381,
+        0.7561930609999763
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 0,
+      "case": 2,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.2960445590000518,
+      "e2e_s": 0.6899382310000419,
+      "id_arrival_s": [
+        0.2960445590000518,
+        0.3527342329999783,
+        0.40974744700008614,
+        0.4628686350000635,
+        0.5215103400000771,
+        0.5779555220000248,
+        0.6336506830000417,
+        0.6884773770000265
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 1,
+      "case": 1,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.18590421599992624,
+      "e2e_s": 0.5833168750000368,
+      "id_arrival_s": [
+        0.18590421599992624,
+        0.24120058699998026,
+        0.2954817439999715,
+        0.35132241099995554,
+        0.408498977000022,
+        0.47057895599994026,
+        0.5266161839999768,
+        0.5826747940000132
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 1,
+      "case": 1,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.20121946699998716,
+      "e2e_s": 0.6048210239999889,
+      "id_arrival_s": [
+        0.20121946699998716,
+        0.2605996170000253,
+        0.31614450600000055,
+        0.37801193999996485,
+        0.43785316299999977,
+        0.49580847300001096,
+        0.5509889920000433,
+        0.6038995689999638
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 1,
+      "case": 2,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.3013578579999603,
+      "e2e_s": 0.6971001269999988,
+      "id_arrival_s": [
+        0.3013578579999603,
+        0.3554281929999661,
+        0.409534434999955,
+        0.46348952899995766,
+        0.5192260420000139,
+        0.57768303499995,
+        0.6416033900000002,
+        0.6959294329999466
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 1,
+      "case": 2,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.2945736130000114,
+      "e2e_s": 0.7125295329999517,
+      "id_arrival_s": [
+        0.2945736130000114,
+        0.35199031499996636,
+        0.4090218009999944,
+        0.47015380000004825,
+        0.5301481210000247,
+        0.5924070150000489,
+        0.6541599089999863,
+        0.7115611430000399
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 1,
+      "case": 0,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.08868080199999895,
+      "e2e_s": 0.4759130659999755,
+      "id_arrival_s": [
+        0.08868080199999895,
+        0.14871706999997514,
+        0.20191749600007824,
+        0.25729360900004394,
+        0.31169941100006326,
+        0.36559547700005623,
+        0.4203980770000726,
+        0.47514285500005826
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 1,
+      "case": 0,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.08262030600008075,
+      "e2e_s": 0.4686762920000547,
+      "id_arrival_s": [
+        0.08262030600008075,
+        0.1371364710000762,
+        0.19279835300005743,
+        0.24781727800007047,
+        0.3017820910000637,
+        0.35482996100006403,
+        0.41186795200007964,
+        0.46795352100002674
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 2,
+      "case": 2,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.29024134600001616,
+      "e2e_s": 0.6748139449999826,
+      "id_arrival_s": [
+        0.29024134600001616,
+        0.34594955700003993,
+        0.4017611209999359,
+        0.45409969000002093,
+        0.5077941079999846,
+        0.5634074680000367,
+        0.6201091509999515,
+        0.6742085280000083
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 2,
+      "case": 2,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.29032003199995415,
+      "e2e_s": 0.7268612929999563,
+      "id_arrival_s": [
+        0.29032003199995415,
+        0.3544680850000077,
+        0.4138999919999833,
+        0.4774206399999912,
+        0.5416918749999695,
+        0.6065575860000081,
+        0.6661494049999419,
+        0.7259151910000128
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 2,
+      "case": 0,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.08675234600002568,
+      "e2e_s": 0.4972794970000223,
+      "id_arrival_s": [
+        0.08675234600002568,
+        0.1476056689999723,
+        0.20539007499996842,
+        0.2643284700000095,
+        0.32314150499996686,
+        0.38001233399995726,
+        0.4419334379999782,
+        0.49643780500002777
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 2,
+      "case": 0,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.10355563200005236,
+      "e2e_s": 0.49231402199995955,
+      "id_arrival_s": [
+        0.10355563200005236,
+        0.15842987799999264,
+        0.21275738300005287,
+        0.2669727930000363,
+        0.32067290899999534,
+        0.37322573599999487,
+        0.4322060939999801,
+        0.49111264199996185
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 2,
+      "case": 1,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.27342086399994514,
+      "e2e_s": 0.7582603089999793,
+      "id_arrival_s": [
+        0.27342086399994514,
+        0.3456550639999705,
+        0.4229720449999377,
+        0.48946530199998506,
+        0.5483519910000041,
+        0.6258710900000324,
+        0.6887340990000439,
+        0.7570708160000095
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 2,
+      "case": 1,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.19087150899997596,
+      "e2e_s": 0.5875603749999527,
+      "id_arrival_s": [
+        0.19087150899997596,
+        0.2511715819999836,
+        0.307684553999934,
+        0.3628436219999003,
+        0.42064320099996166,
+        0.4768079419999367,
+        0.5324317879999398,
+        0.5869262059999301
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 3,
+      "case": 0,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.08691950500008261,
+      "e2e_s": 0.46693603900007474,
+      "id_arrival_s": [
+        0.08691950500008261,
+        0.1396539649999795,
+        0.19360663500003739,
+        0.24851479200003723,
+        0.30463169799998013,
+        0.3570586580000281,
+        0.4120098970000754,
+        0.46594046500001696
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 3,
+      "case": 0,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.07936075800000708,
+      "e2e_s": 0.464255779000041,
+      "id_arrival_s": [
+        0.07936075800000708,
+        0.13651026399998045,
+        0.18894791000002442,
+        0.24223930100004054,
+        0.2951771580000013,
+        0.3486065920000101,
+        0.4013056759999927,
+        0.4637789020000582
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 3,
+      "case": 1,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.17749522399992657,
+      "e2e_s": 0.5980087699999785,
+      "id_arrival_s": [
+        0.17749522399992657,
+        0.2320261599999185,
+        0.28943460899995443,
+        0.35005837099993187,
+        0.4099189019999585,
+        0.4714929219999249,
+        0.5326406099999303,
+        0.5972870909999983
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 3,
+      "case": 1,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.1935164660000055,
+      "e2e_s": 0.613983734000044,
+      "id_arrival_s": [
+        0.1935164660000055,
+        0.2560713380000834,
+        0.31841857800009166,
+        0.37587787800009664,
+        0.43530703500005075,
+        0.4942103630000929,
+        0.5526857330000894,
+        0.6128990270000259
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 3,
+      "case": 2,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.33299726899997495,
+      "e2e_s": 0.7324178000000074,
+      "id_arrival_s": [
+        0.33299726899997495,
+        0.39139463300000443,
+        0.44934648699995705,
+        0.5073110649999535,
+        0.5639395979999335,
+        0.6190321119998998,
+        0.6739740669999037,
+        0.7315972049999573
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 3,
+      "case": 2,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.34678073699990364,
+      "e2e_s": 0.7815304759999435,
+      "id_arrival_s": [
+        0.34678073699990364,
+        0.40694722199998523,
+        0.46746532699989984,
+        0.5292833279999059,
+        0.5930728699999008,
+        0.6551439849999952,
+        0.7155935289999888,
+        0.7805480609999904
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 4,
+      "case": 1,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.23950802399997428,
+      "e2e_s": 0.6594538539999348,
+      "id_arrival_s": [
+        0.23950802399997428,
+        0.29748598599996967,
+        0.3563273269999172,
+        0.415389475999973,
+        0.48349975799999356,
+        0.541974411999945,
+        0.5984609449999425,
+        0.6583202049999954
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 4,
+      "case": 1,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.27684932200008916,
+      "e2e_s": 0.696517401000051,
+      "id_arrival_s": [
+        0.27684932200008916,
+        0.33661654500008353,
+        0.39317139000002044,
+        0.448885940000082,
+        0.5064694190000409,
+        0.5656275590000632,
+        0.6291382630000726,
+        0.6953193470000087
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 4,
+      "case": 2,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.4613097019999941,
+      "e2e_s": 0.8744852689999334,
+      "id_arrival_s": [
+        0.4613097019999941,
+        0.5204418549999446,
+        0.5795621999999412,
+        0.6383749189999435,
+        0.6976606089999677,
+        0.7565897109999469,
+        0.8147406489999867,
+        0.8738528719999294
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 4,
+      "case": 2,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.39874776499993914,
+      "e2e_s": 0.812414123999929,
+      "id_arrival_s": [
+        0.39874776499993914,
+        0.4557995860000119,
+        0.515012277999972,
+        0.5743414869999697,
+        0.6314847940000163,
+        0.6892110139999659,
+        0.7513987720000159,
+        0.8114582380000002
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 4,
+      "case": 0,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.08928483299996515,
+      "e2e_s": 0.4930258890000232,
+      "id_arrival_s": [
+        0.08928483299996515,
+        0.14508349200002613,
+        0.2010462790000247,
+        0.26067750100003195,
+        0.3207527009999467,
+        0.37872610700003406,
+        0.4363309970000273,
+        0.4921455649999871
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 4,
+      "case": 0,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.09284997400004613,
+      "e2e_s": 0.5040994180000098,
+      "id_arrival_s": [
+        0.09284997400004613,
+        0.15117206700006136,
+        0.21169347700003982,
+        0.2743155389999856,
+        0.33381922199998826,
+        0.3908206280000286,
+        0.44756015600000865,
+        0.5032495940000672
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 5,
+      "case": 2,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.37208414899998843,
+      "e2e_s": 0.792645810999943,
+      "id_arrival_s": [
+        0.37208414899998843,
+        0.43361815899993417,
+        0.4926744279999866,
+        0.5512757850000298,
+        0.6112981859999991,
+        0.6694361159999289,
+        0.7295166779999818,
+        0.7913552589999426
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 5,
+      "case": 2,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.39038579800001116,
+      "e2e_s": 0.8184172170000465,
+      "id_arrival_s": [
+        0.39038579800001116,
+        0.45408193299999766,
+        0.5165212310000697,
+        0.573919763000049,
+        0.6318622600000481,
+        0.6897990300000174,
+        0.7518768830000226,
+        0.8176966790000506
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 5,
+      "case": 0,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.09193744300000617,
+      "e2e_s": 0.5111303239999643,
+      "id_arrival_s": [
+        0.09193744300000617,
+        0.1521322759999748,
+        0.20979341800000384,
+        0.2687530319999496,
+        0.3275680919999786,
+        0.3856083440000475,
+        0.4499725739999576,
+        0.5101143289999754
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 5,
+      "case": 0,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.09775408999996671,
+      "e2e_s": 0.509536034000007,
+      "id_arrival_s": [
+        0.09775408999996671,
+        0.15731394299996282,
+        0.2138648389999389,
+        0.271272434000025,
+        0.3322958909999443,
+        0.38898559400001886,
+        0.4512057619999723,
+        0.5086890899999617
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 5,
+      "case": 1,
+      "route": "direct",
+      "ok": true,
+      "first_content_s": 0.23003988299990397,
+      "e2e_s": 0.6637200239999856,
+      "id_arrival_s": [
+        0.23003988299990397,
+        0.28996575899998334,
+        0.35025113699998656,
+        0.4091365809999843,
+        0.470084394999958,
+        0.532698542999924,
+        0.5949983339999108,
+        0.6627093879999393
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "repeat": 5,
+      "case": 1,
+      "route": "gateway",
+      "ok": true,
+      "first_content_s": 0.21819301999994423,
+      "e2e_s": 0.6508524189999889,
+      "id_arrival_s": [
+        0.21819301999994423,
+        0.2825540449999835,
+        0.34553948699999637,
+        0.4091483939999989,
+        0.47373633999995945,
+        0.5305991139999833,
+        0.5909491469999466,
+        0.6490662930000326
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    }
+  ],
+  "checks": [
+    {
+      "route": "direct",
+      "case": 0,
+      "ok": true,
+      "response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": " that it is a place where people can"
+            },
+            "finish_reason": "length"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        },
+        "lab_token_ids": [
+          338,
+          357,
+          314,
+          253,
+          1379,
+          837,
+          701,
+          416
+        ]
+      }
+    },
+    {
+      "route": "gateway",
+      "case": 0,
+      "ok": true,
+      "response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": " that it is a place where people can"
+            },
+            "finish_reason": "length"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        },
+        "lab_token_ids": [
+          338,
+          357,
+          314,
+          253,
+          1379,
+          837,
+          701,
+          416
+        ]
+      }
+    },
+    {
+      "route": "direct",
+      "case": 1,
+      "ok": true,
+      "response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "10000000"
+            },
+            "finish_reason": "length"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        },
+        "lab_token_ids": [
+          33,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "route": "gateway",
+      "case": 1,
+      "ok": true,
+      "response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "10000000"
+            },
+            "finish_reason": "length"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        },
+        "lab_token_ids": [
+          33,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "route": "direct",
+      "case": 2,
+      "ok": true,
+      "response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "10. The train crosses the river"
+            },
+            "finish_reason": "length"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        },
+        "lab_token_ids": [
+          33,
+          32,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626
+        ]
+      }
+    },
+    {
+      "route": "gateway",
+      "case": 2,
+      "ok": true,
+      "response": {
+        "choices": [
+          {
+            "message": {
+              "role": "assistant",
+              "content": "10. The train crosses the river"
+            },
+            "finish_reason": "length"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        },
+        "lab_token_ids": [
+          33,
+          32,
+          30,
+          378,
+          4445,
+          21973,
+          260,
+          4626
+        ]
+      }
+    }
+  ],
+  "warmups": [
+    {
+      "route": "direct",
+      "case": 0,
+      "ok": true,
+      "first_content_s": 0.08231225800000175,
+      "e2e_s": 0.4699294470000268,
+      "id_arrival_s": [
+        0.08231225800000175,
+        0.13692090000006374,
+        0.19424252500004968,
+        0.24958549899997706,
+        0.302269524000053,
+        0.356572462000031,
+        0.413122670000007,
+        0.46912419399995997
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "route": "gateway",
+      "case": 0,
+      "ok": true,
+      "first_content_s": 0.08463151399996605,
+      "e2e_s": 0.45012422499996774,
+      "id_arrival_s": [
+        0.08463151399996605,
+        0.13689399999998386,
+        0.18843914299998232,
+        0.24078232799990928,
+        0.292673964999949,
+        0.34437015199989673,
+        0.3960004109999318,
+        0.4490363929999148
+      ],
+      "ids": [
+        338,
+        357,
+        314,
+        253,
+        1379,
+        837,
+        701,
+        416
+      ],
+      "text": " that it is a place where people can",
+      "usage_events": [
+        {
+          "prompt_tokens": 9,
+          "completion_tokens": 8,
+          "total_tokens": 17
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "route": "direct",
+      "case": 1,
+      "ok": true,
+      "first_content_s": 0.17915864599990527,
+      "e2e_s": 0.5784792929999867,
+      "id_arrival_s": [
+        0.17915864599990527,
+        0.23479997699996602,
+        0.2898114949999808,
+        0.34764796499996464,
+        0.4031578939999463,
+        0.4623947530000123,
+        0.520669016999932,
+        0.577764393999928
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "route": "gateway",
+      "case": 1,
+      "ok": true,
+      "first_content_s": 0.185654956999997,
+      "e2e_s": 0.5825998349999963,
+      "id_arrival_s": [
+        0.185654956999997,
+        0.24018930100010039,
+        0.3020582290000675,
+        0.36064953300001434,
+        0.4169499619999897,
+        0.4721481900000981,
+        0.5255593290000888,
+        0.5812429250000832
+      ],
+      "ids": [
+        33,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "text": "10000000",
+      "usage_events": [
+        {
+          "prompt_tokens": 67,
+          "completion_tokens": 8,
+          "total_tokens": 75
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "route": "direct",
+      "case": 2,
+      "ok": true,
+      "first_content_s": 0.3407706959999359,
+      "e2e_s": 0.7528683040000033,
+      "id_arrival_s": [
+        0.3407706959999359,
+        0.3962800030000153,
+        0.45458314899997276,
+        0.5212132609999571,
+        0.5821042009999928,
+        0.6421156479999581,
+        0.6972106219999432,
+        0.7521825189999163
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    },
+    {
+      "route": "gateway",
+      "case": 2,
+      "ok": true,
+      "first_content_s": 0.30975776399998267,
+      "e2e_s": 0.7378006940000432,
+      "id_arrival_s": [
+        0.30975776399998267,
+        0.36959220400001414,
+        0.43891157400003067,
+        0.4990541060000169,
+        0.561052755999981,
+        0.6221175540000559,
+        0.681008410000004,
+        0.7367812239999694
+      ],
+      "ids": [
+        33,
+        32,
+        30,
+        378,
+        4445,
+        21973,
+        260,
+        4626
+      ],
+      "text": "10. The train crosses the river",
+      "usage_events": [
+        {
+          "prompt_tokens": 133,
+          "completion_tokens": 8,
+          "total_tokens": 141
+        }
+      ],
+      "finish_reasons": [
+        "length"
+      ],
+      "done": true,
+      "slo_met": true
+    }
+  ],
+  "first_slo_s": 0.6,
+  "end_slo_s": 3.0,
+  "repeats": 6,
+  "threads": 2,
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "torch": "2.8.0+cpu",
+    "transformers": "4.55.4",
+    "tokenizers": "0.21.4",
+    "fastapi": "0.141.1",
+    "httpx": "0.28.1",
+    "uvicorn": "0.52.1",
+    "safetensors": "0.8.0"
+  },
+  "contract": {
+    "model": "HuggingFaceTB/SmolLM2-135M",
+    "revision_label": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+    "scope": "operator-declared model identity; API contract only; verify weights separately",
+    "fixture": false,
+    "max_tokens": 8,
+    "passed": true,
+    "routes": {
+      "direct": {
+        "advertised": true,
+        "nonstream_ok": true,
+        "stream_ok": true,
+        "nonstream_completion_tokens": 8,
+        "stream_completion_tokens": 8,
+        "errors": [],
+        "passed": true
+      },
+      "gateway": {
+        "advertised": true,
+        "nonstream_ok": true,
+        "stream_ok": true,
+        "nonstream_completion_tokens": 8,
+        "stream_completion_tokens": 8,
+        "errors": [],
+        "passed": true
+      }
+    }
+  },
+  "gateway_metrics": "serving_active 0\nserving_pending 0\nserving_requests_accepted_total 26\nserving_requests_rejected_total 0\nserving_requests_completed_total 26\nserving_requests_failed_total 0\nserving_requests_cancelled_total 0\nserving_admission_rejected_total{reason=\"full\"} 0\nserving_admission_rejected_total{reason=\"timeout\"} 0\n# TYPE serving_admission_wait_seconds histogram\nserving_admission_wait_seconds_bucket{le=\"0.005\"} 26\nserving_admission_wait_seconds_bucket{le=\"0.01\"} 26\nserving_admission_wait_seconds_bucket{le=\"0.025\"} 26\nserving_admission_wait_seconds_bucket{le=\"0.05\"} 26\nserving_admission_wait_seconds_bucket{le=\"0.1\"} 26\nserving_admission_wait_seconds_bucket{le=\"0.25\"} 26\nserving_admission_wait_seconds_bucket{le=\"0.5\"} 26\nserving_admission_wait_seconds_bucket{le=\"1.0\"} 26\nserving_admission_wait_seconds_bucket{le=\"2.0\"} 26\nserving_admission_wait_seconds_bucket{le=\"5.0\"} 26\nserving_admission_wait_seconds_bucket{le=\"10.0\"} 26\nserving_admission_wait_seconds_bucket{le=\"30.0\"} 26\nserving_admission_wait_seconds_bucket{le=\"120.0\"} 26\nserving_admission_wait_seconds_bucket{le=\"+Inf\"} 26\nserving_admission_wait_seconds_sum 0.004486594\nserving_admission_wait_seconds_count 26\n# TYPE serving_request_duration_seconds histogram\nserving_request_duration_seconds_bucket{le=\"0.005\"} 0\nserving_request_duration_seconds_bucket{le=\"0.01\"} 0\nserving_request_duration_seconds_bucket{le=\"0.025\"} 0\nserving_request_duration_seconds_bucket{le=\"0.05\"} 0\nserving_request_duration_seconds_bucket{le=\"0.1\"} 0\nserving_request_duration_seconds_bucket{le=\"0.25\"} 0\nserving_request_duration_seconds_bucket{le=\"0.5\"} 5\nserving_request_duration_seconds_bucket{le=\"1.0\"} 26\nserving_request_duration_seconds_bucket{le=\"2.0\"} 26\nserving_request_duration_seconds_bucket{le=\"5.0\"} 26\nserving_request_duration_seconds_bucket{le=\"10.0\"} 26\nserving_request_duration_seconds_bucket{le=\"30.0\"} 26\nserving_request_duration_seconds_bucket{le=\"120.0\"} 26\nserving_request_duration_seconds_bucket{le=\"+Inf\"} 26\nserving_request_duration_seconds_sum 15.779580971\nserving_request_duration_seconds_count 26\n"
+}
