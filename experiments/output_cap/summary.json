@@ -1,0 +1,64 @@
+{
+  "paired_short_minus_fifo_hits": {
+    "mixed": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "uniform": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "reference_output_lengths": {
+    "mixed": [
+      2,
+      14,
+      2,
+      14
+    ],
+    "uniform": [
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "totals": {
+    "mixed/fifo": {
+      "200": 28,
+      "429": 4,
+      "hits": 8,
+      "long_hits": 3,
+      "short_hits": 5,
+      "submitted": 32
+    },
+    "mixed/short": {
+      "200": 26,
+      "429": 6,
+      "hits": 8,
+      "long_hits": 3,
+      "short_hits": 5,
+      "submitted": 32
+    },
+    "uniform/fifo": {
+      "200": 28,
+      "429": 4,
+      "hits": 8,
+      "long_hits": 3,
+      "short_hits": 5,
+      "submitted": 32
+    },
+    "uniform/short": {
+      "200": 28,
+      "429": 4,
+      "hits": 9,
+      "long_hits": 3,
+      "short_hits": 6,
+      "submitted": 32
+    }
+  }
+}

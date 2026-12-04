@@ -51,7 +51,7 @@ def start(stack, client, app, env):
 
 def request(client,url,case,stream=True):
     payload=dict(model=MODEL,messages=[dict(role="user",content=case["prompt"])],
-                 temperature=0,max_tokens=STEPS,stream=stream)
+                 temperature=0,max_tokens=case.get("max_tokens", STEPS),stream=stream)
     expected_usage=dict(prompt_tokens=len(case["input_ids"]),completion_tokens=len(case["output_ids"]),
                         total_tokens=len(case["input_ids"])+len(case["output_ids"]))
     start_time=time.perf_counter()
