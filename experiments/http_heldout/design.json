@@ -1,0 +1,22 @@
+{
+  "seeds": [41, 42, 43, 44, 45, 46],
+  "arrival_rates": [2, 6],
+  "policies": ["fifo", "short", "aged"],
+  "age_s": 0.6,
+  "first_slo_s": 0.6,
+  "end_slo_s": 3,
+  "max_active": 1,
+  "max_pending": 4,
+  "queue_timeout_s": 10,
+  "copies_per_prompt": 2,
+  "long_min_tokens": 64,
+  "short_max_tokens": 20,
+  "max_new_tokens": 8,
+  "selection_rule": "Retain FIFO unless another policy improves all-arrival SLO hits at both rates without reducing long-class SLO by more than two percentage points at either rate. Report completed long-request queue waits and worst observed waits separately.",
+  "prompts": [
+    "A baker begins making bread by",
+    "The largest planet in our solar system is",
+    "A museum curator prepared a display of maps drawn before reliable clocks were common. Each cabinet showed a different coastline, and several maps disagreed about the shape of the same island. A visitor asked how sailors could tell which map to trust during a difficult crossing. The curator pointed toward a notebook that recorded observations from several independent voyages. The notebook helped the sailors because",
+    "In the village garden, two small plots were planted with the same variety of beans on the same day. One plot received water every morning and the second received the same total amount in two larger portions each week. The gardeners kept notes about rainfall and the number of pods they picked. At the end of the summer they compared the two harvests and noticed"
+  ]
+}
