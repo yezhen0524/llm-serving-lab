@@ -109,9 +109,9 @@ class ManagedStreamingResponse(StreamingResponse):
                     await self.finish('cancelled')
 
 
-def create_app(config=None, transport=None):
+def create_app(config=None, transport=None, admission=None):
     config = config or Settings.from_env()
-    gate = Admission(config)
+    gate = Admission(config) if admission is None else admission
     counts = Counter()
     queue_hist = Histogram("serving_admission_wait_seconds")
     duration_hist = Histogram("serving_request_duration_seconds")
@@ -249,3 +249,4 @@ def create_app(config=None, transport=None):
 
 
 app = create_app()
+
